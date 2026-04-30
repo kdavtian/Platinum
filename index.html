@@ -5,417 +5,293 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Platinum Oil — Genuine Lubricants Armenia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 :root{
-  --black:#07070a;--dark:#0e0e12;--dark2:#141418;--dark3:#1c1c22;--dark4:#242430;
-  --gold:#c9a84c;--gold-l:#e2c97e;--gold-d:#8a6e2f;--gold-dim:rgba(201,168,76,0.12);
-  --plat:#d4d4d8;--white:#f2f2ee;
-  --muted:#7a7a8a;--muted2:#55555f;
-  --green:#3ecf6e;--orange:#e07c30;--red:#cf3e3e;
-  --border:rgba(201,168,76,0.13);--border2:rgba(255,255,255,0.06);
+  --gold:#c9a84c;
+  --gold-dark:#a8892e;
+  --gold-light:#f0d878;
+  --gold-bg:#faf6ec;
+  --black:#111111;
+  --dark:#1a1a1a;
+  --gray:#f4f4f4;
+  --gray2:#e8e8e8;
+  --text:#222222;
+  --text2:#555555;
+  --text3:#888888;
+  --white:#ffffff;
+  --green:#1a7a3a;
   --radius:8px;
+  --shadow:0 2px 12px rgba(0,0,0,0.08);
+  --shadow-md:0 4px 24px rgba(0,0,0,0.12);
 }
-body{font-family:'Barlow',sans-serif;background:var(--black);color:var(--white);overflow-x:hidden;cursor:default}
+body{font-family:'Open Sans',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;font-size:14px;line-height:1.6}
+a{text-decoration:none;color:inherit}
+button{font-family:'Open Sans',sans-serif;cursor:pointer}
+img{max-width:100%}
 
-/* ─── TOPBAR ─── */
-.topbar{background:var(--gold);padding:6px 0;font-size:11.5px;font-weight:600;letter-spacing:.04em;color:var(--black)}
-.topbar-inner{max-width:1380px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.topbar-left{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.topbar a{color:var(--black);text-decoration:none;display:flex;align-items:center;gap:5px;transition:opacity .2s}
-.topbar a:hover{opacity:.7}
-.lang-sw{display:flex;gap:4px}
-.lang-sw span{cursor:pointer;padding:1px 7px;border:1px solid rgba(0,0,0,.2);border-radius:2px;font-size:10.5px;font-weight:700;transition:all .2s}
-.lang-sw span.active{background:var(--black);color:var(--gold);border-color:var(--black)}
+/* ── TOPBAR ── */
+.topbar{background:var(--black);color:#fff;padding:9px 0;font-size:12.5px}
+.topbar-inner{max-width:1280px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topbar-left{display:flex;align-items:center;gap:6px}
+.topbar-cta{color:var(--gold);font-weight:700;margin-left:4px;text-decoration:underline;cursor:pointer}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.topbar-icon{font-size:14px}
 
-/* ─── HEADER ─── */
-header{background:rgba(14,14,18,.97);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:200;backdrop-filter:blur(12px)}
-.header-inner{max-width:1380px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:28px;height:68px}
-.logo{display:flex;flex-direction:column;line-height:1;text-decoration:none;flex-shrink:0;gap:1px}
-.logo-top{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--gold);letter-spacing:.07em}
-.logo-sub{font-size:8.5px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+/* ── HEADER ── */
+header{background:var(--white);border-bottom:2px solid var(--gold);position:sticky;top:0;z-index:300;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+.header-inner{max-width:1280px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:28px;height:66px}
+.logo{display:flex;flex-direction:column;line-height:1;text-decoration:none;flex-shrink:0}
+.logo-top{font-family:'Montserrat',sans-serif;font-size:22px;font-weight:900;color:var(--black);letter-spacing:.04em}
+.logo-top span{color:var(--gold)}
+.logo-sub{font-size:9px;letter-spacing:.18em;color:var(--text3);text-transform:uppercase;margin-top:2px}
 nav{display:flex;align-items:center;gap:2px;flex:1}
-nav a{color:var(--plat);text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.04em;padding:6px 11px;border-radius:4px;transition:all .2s;white-space:nowrap;cursor:pointer}
-nav a:hover,nav a.active{color:var(--gold);background:var(--gold-dim)}
-.hdr-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.icon-btn{background:none;border:none;color:var(--plat);cursor:pointer;padding:8px;border-radius:5px;font-size:17px;transition:color .2s;display:flex;align-items:center;justify-content:center;position:relative}
+nav a{color:var(--text);font-size:13.5px;font-weight:600;font-family:'Montserrat',sans-serif;padding:6px 14px;border-radius:4px;transition:all .2s;white-space:nowrap;display:flex;align-items:center;gap:4px}
+nav a:hover{color:var(--gold);background:var(--gold-bg)}
+nav a.active{color:var(--gold)}
+.nav-arrow{font-size:10px;opacity:.6}
+.header-search{flex:1;max-width:280px;display:flex;border:1.5px solid var(--gray2);border-radius:6px;overflow:hidden;transition:border-color .2s}
+.header-search:focus-within{border-color:var(--gold)}
+.header-search input{flex:1;border:none;padding:8px 12px;font-size:13px;font-family:'Open Sans',sans-serif;outline:none;color:var(--text)}
+.header-search input::placeholder{color:var(--text3)}
+.header-search button{background:var(--gold);border:none;padding:0 12px;color:var(--black);font-size:15px;cursor:pointer;transition:background .2s}
+.header-search button:hover{background:var(--gold-dark)}
+.header-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.lang-btn{display:flex;align-items:center;gap:6px;padding:6px 12px;border:1.5px solid var(--gray2);border-radius:6px;font-size:12.5px;font-weight:600;font-family:'Montserrat',sans-serif;background:var(--white);cursor:pointer;transition:all .2s}
+.lang-btn:hover{border-color:var(--gold)}
+.icon-btn{background:none;border:none;color:var(--text);font-size:20px;padding:6px 8px;border-radius:5px;transition:color .2s;position:relative}
 .icon-btn:hover{color:var(--gold)}
-.cart-count{position:absolute;top:3px;right:2px;background:var(--gold);color:var(--black);font-size:8.5px;font-weight:800;width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.btn-help{background:var(--gold);color:var(--black);font-family:'Barlow Condensed',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:8px 16px;border:none;border-radius:4px;cursor:pointer;white-space:nowrap;transition:all .2s;text-decoration:none}
-.btn-help:hover{background:var(--gold-l)}
-
-/* ─── PAGES ─── */
-.page{display:none}
-.page.active{display:block}
-
-/* ─── BUTTONS ─── */
-.btn-primary{background:var(--gold);color:var(--black);font-family:'Barlow Condensed',sans-serif;font-size:13.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:13px 26px;border:none;border-radius:4px;cursor:pointer;transition:all .25s;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
-.btn-primary:hover{background:var(--gold-l);transform:translateY(-1px)}
-.btn-sec{background:transparent;color:var(--white);font-family:'Barlow Condensed',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:12px 26px;border:1px solid rgba(255,255,255,.18);border-radius:4px;cursor:pointer;transition:all .25s;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
-.btn-sec:hover{border-color:var(--gold);color:var(--gold)}
-.btn-gold-out{background:transparent;color:var(--gold);font-family:'Barlow Condensed',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:12px 26px;border:1px solid var(--gold-d);border-radius:4px;cursor:pointer;transition:all .25s;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
-.btn-gold-out:hover{background:var(--gold-dim);border-color:var(--gold)}
-
-/* ─── CONTAINERS / SECTION HEADERS ─── */
-.container{max-width:1380px;margin:0 auto;padding:0 28px}
-section{padding:90px 0}
-.sec-label{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:11px;margin-bottom:14px}
-.sec-label::before{content:'';width:22px;height:1px;background:var(--gold)}
-.sec-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(34px,4vw,52px);letter-spacing:.02em;line-height:1;color:var(--white);margin-bottom:14px}
-.sec-sub{font-size:15px;font-weight:300;color:var(--muted);max-width:540px;line-height:1.65}
-.sec-header{margin-bottom:52px}
-
-/* ════════════════════════════════════════
-   HOMEPAGE
-════════════════════════════════════════ */
+.cart-badge{position:absolute;top:2px;right:2px;background:var(--gold);color:var(--black);font-size:9px;font-weight:800;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif}
 
 /* ── HERO ── */
-.hero{position:relative;min-height:91vh;display:flex;align-items:center;overflow:hidden;background:var(--black)}
-.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 65% 80% at 68% 50%,rgba(201,168,76,.07) 0%,transparent 70%),radial-gradient(ellipse 40% 60% at 15% 85%,rgba(201,168,76,.04) 0%,transparent 60%)}
-.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.035) 1px,transparent 1px);background-size:58px 58px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 10%,transparent 100%)}
-.hero-inner{position:relative;max-width:1380px;margin:0 auto;padding:0 28px;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-.hero-content{padding:56px 0}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
-.hero-eyebrow::before{content:'';width:30px;height:1px;background:var(--gold)}
-.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(48px,5.5vw,82px);line-height:.96;letter-spacing:.02em;color:var(--white);margin-bottom:22px}
+.hero{position:relative;background:var(--black);overflow:hidden;min-height:520px;display:flex;align-items:center}
+.hero-bg-img{position:absolute;inset:0;background:linear-gradient(105deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.2) 100%),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600&q=80') center/cover no-repeat;width:100%;height:100%}
+.hero-inner{position:relative;max-width:1280px;margin:0 auto;padding:64px 24px;width:100%;display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center}
+.hero-eyebrow{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero h1{font-family:'Montserrat',sans-serif;font-size:clamp(36px,4.5vw,58px);font-weight:900;line-height:1.08;color:#fff;margin-bottom:8px}
 .hero h1 em{color:var(--gold);font-style:normal;display:block}
-.hero-sub{font-size:16px;font-weight:300;line-height:1.68;color:var(--plat);max-width:460px;margin-bottom:38px;opacity:.88}
-.hero-btns{display:flex;gap:11px;flex-wrap:wrap;margin-bottom:52px}
-.trust-row{display:flex;gap:20px;flex-wrap:wrap}
-.trust-badge{display:flex;align-items:center;gap:7px;font-size:11.5px;font-weight:500;color:var(--muted);letter-spacing:.03em}
-.trust-icon{width:26px;height:26px;background:rgba(201,168,76,.1);border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;flex-shrink:0}
+.hero-sub{font-size:15px;color:rgba(255,255,255,.75);margin-bottom:28px;line-height:1.65;max-width:480px;font-weight:300}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px}
+.btn-gold{background:var(--gold);color:var(--black);font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;padding:13px 24px;border:none;border-radius:6px;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-1px);box-shadow:0 4px 16px rgba(201,168,76,.4)}
+.btn-outline-white{background:transparent;color:#fff;font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;padding:12px 24px;border:2px solid rgba(255,255,255,.5);border-radius:6px;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.btn-outline-white:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.hero-trust{display:flex;gap:20px;flex-wrap:wrap}
+.hero-trust-item{display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(255,255,255,.7)}
+.hero-trust-icon{width:30px;height:30px;background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.hero-trust-text strong{display:block;color:#fff;font-size:11.5px;font-weight:600}
+.hero-trust-text span{font-size:10.5px;color:rgba(255,255,255,.55)}
 
-/* Hero Visual */
-.hero-visual{position:relative;height:540px;display:flex;align-items:flex-end;justify-content:center}
-.bottles{display:flex;align-items:flex-end;justify-content:center;gap:12px;height:100%}
-.bottle{display:flex;flex-direction:column;align-items:center;cursor:pointer}
-.bottle:hover .bottle-wrap{transform:translateY(-14px)}
-.bottle-cap{border-radius:4px 4px 0 0;flex-shrink:0}
-.bottle-wrap{border-radius:14px 14px 7px 7px;position:relative;overflow:hidden;box-shadow:0 28px 72px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.04);transition:transform .4s ease;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px 10px}
-.b1 .bottle-wrap{background:linear-gradient(155deg,#192819 0%,#0c160c 50%,#060d06 100%);width:128px;height:310px}
-.b2 .bottle-wrap{background:linear-gradient(155deg,#1e1a08 0%,#120f02 50%,#080600 100%);width:116px;height:276px}
-.b3 .bottle-wrap{background:linear-gradient(155deg,#1e120a 0%,#120800 50%,#080400 100%);width:108px;height:254px}
-.b1 .bottle-cap{background:linear-gradient(to bottom,#2a2a2a,#181818);width:46px;height:30px}
-.b2 .bottle-cap{background:linear-gradient(to bottom,#c9a84c,#7a5e20);width:42px;height:27px}
-.b3 .bottle-cap{background:linear-gradient(to bottom,#b83020,#7a1a10);width:38px;height:24px}
-.bottle-shine{position:absolute;top:0;left:8%;width:22%;height:100%;background:linear-gradient(to right,transparent,rgba(255,255,255,.055),transparent);border-radius:50%}
-.bottle-label{position:relative;z-index:2;text-align:center;padding:8px 6px}
-.bottle-brand{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:.08em;margin-bottom:3px}
-.b1 .bottle-brand{color:#6ecf6e}
-.b2 .bottle-brand{color:var(--gold)}
-.b3 .bottle-brand{color:#d07040}
-.bottle-name{font-size:9px;font-weight:600;letter-spacing:.1em;color:rgba(255,255,255,.55);line-height:1.3;text-transform:uppercase;margin-bottom:8px}
-.bottle-visc{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:700;color:rgba(255,255,255,.92)}
-.bottle-type{font-size:7.5px;letter-spacing:.12em;color:rgba(255,255,255,.35);text-transform:uppercase;margin-top:2px}
-.bottle-glow{position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);width:80%;height:36px;border-radius:50%;filter:blur(14px);opacity:.55}
-.b1 .bottle-glow{background:rgba(0,180,0,.5)}
-.b2 .bottle-glow{background:rgba(201,168,76,.6)}
-.b3 .bottle-glow{background:rgba(190,80,0,.5)}
-.float-badge{position:absolute;background:rgba(20,20,26,.92);border:1px solid var(--border);border-radius:9px;padding:11px 15px;display:flex;align-items:center;gap:9px;backdrop-filter:blur(12px);box-shadow:0 8px 28px rgba(0,0,0,.5)}
-.fb1{top:52px;right:8px}
-.fb2{bottom:68px;left:0}
-.fb-icon{font-size:20px}
-.fb-label{font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
-.fb-val{font-size:12.5px;font-weight:600;color:var(--white);margin-top:1px}
+/* HERO OIL FINDER CARD */
+.hero-finder{background:#fff;border-radius:12px;padding:24px;box-shadow:0 8px 40px rgba(0,0,0,.25)}
+.hero-finder h3{font-family:'Montserrat',sans-serif;font-size:16px;font-weight:800;color:var(--black);margin-bottom:4px}
+.hero-finder p{font-size:12px;color:var(--text3);margin-bottom:16px}
+.finder-steps{display:flex;flex-direction:column;gap:10px;margin-bottom:14px}
+.finder-step-label{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text3);margin-bottom:4px;display:flex;align-items:center;gap:6px}
+.finder-step-num{width:18px;height:18px;background:var(--gold);color:var(--black);border-radius:50%;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif}
+.finder-select{width:100%;padding:9px 12px;border:1.5px solid var(--gray2);border-radius:6px;font-size:13px;font-family:'Open Sans',sans-serif;color:var(--text);background:var(--white);cursor:pointer;outline:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;transition:border-color .2s}
+.finder-select:focus{border-color:var(--gold)}
+.btn-finder{width:100%;background:var(--black);color:#fff;font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;padding:12px;border:none;border-radius:6px;cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:12px}
+.btn-finder:hover{background:var(--gold);color:var(--black)}
+.finder-tags{display:flex;flex-wrap:wrap;gap:6px}
+.finder-tag{display:flex;align-items:center;gap:4px;font-size:11px;color:var(--green);font-weight:600}
+.finder-tag::before{content:'✓';font-size:11px}
 
-/* ── QUICK ACTIONS ── */
-.quick-actions{background:var(--dark2);border-top:1px solid var(--border2);border-bottom:1px solid var(--border2);padding:0}
-.qa-grid{display:grid;grid-template-columns:repeat(3,1fr)}
-.qa-card{padding:44px 36px;border-right:1px solid var(--border2);position:relative;overflow:hidden;cursor:pointer;transition:background .3s}
-.qa-card:last-child{border-right:none}
-.qa-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .35s;transform-origin:left}
-.qa-card:hover::before{transform:scaleX(1)}
-.qa-card:hover{background:rgba(201,168,76,.04)}
-.qa-num{font-family:'Bebas Neue',sans-serif;font-size:44px;color:rgba(201,168,76,.08);line-height:1;margin-bottom:18px}
-.qa-icon{font-size:26px;margin-bottom:14px;display:block}
-.qa-title{font-family:'Barlow Condensed',sans-serif;font-size:21px;font-weight:700;letter-spacing:.03em;color:var(--white);margin-bottom:8px}
-.qa-text{font-size:13.5px;color:var(--muted);line-height:1.6;margin-bottom:22px}
-.qa-link{font-family:'Barlow Condensed',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:5px;transition:gap .2s;cursor:pointer;border:none;background:none}
-.qa-link:hover{gap:9px}
+/* ── TRUST STRIP ── */
+.trust-strip{background:var(--white);border-bottom:1px solid var(--gray2);padding:18px 0}
+.trust-strip-inner{max-width:1280px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.trust-item{display:flex;align-items:center;gap:12px;padding:10px 0}
+.trust-item-icon{font-size:24px;flex-shrink:0;color:var(--gold)}
+.trust-item-title{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;color:var(--black);margin-bottom:1px}
+.trust-item-text{font-size:11.5px;color:var(--text3)}
+.trust-divider{width:1px;background:var(--gray2);margin:0 8px}
 
-/* ── GENUINE ── */
-.genuine{background:var(--dark);position:relative;overflow:hidden}
-.genuine-bg{position:absolute;inset:0;background:radial-gradient(ellipse 50% 100% at 100% 50%,rgba(201,168,76,.05) 0%,transparent 70%)}
-.genuine-inner{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:center}
-.genuine-hl{font-family:'Bebas Neue',sans-serif;font-size:clamp(38px,4.5vw,62px);line-height:.96;letter-spacing:.02em;color:var(--white);margin-bottom:18px}
-.genuine-hl span{color:var(--gold);display:block}
-.genuine-sub{font-size:14.5px;color:var(--muted);line-height:1.72;margin-bottom:30px;font-weight:300}
-.genuine-btns{display:flex;gap:11px;flex-wrap:wrap}
-.g-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.g-card{background:var(--dark2);border:1px solid var(--border2);border-radius:var(--radius);padding:26px 22px;transition:border-color .3s;position:relative;overflow:hidden}
-.g-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent);opacity:0;transition:opacity .3s}
-.g-card:hover{border-color:rgba(201,168,76,.25)}
-.g-card:hover::after{opacity:1}
-.g-card-icon{font-size:24px;margin-bottom:11px}
-.g-card-title{font-family:'Barlow Condensed',sans-serif;font-size:14.5px;font-weight:700;letter-spacing:.05em;color:var(--gold);margin-bottom:7px;text-transform:uppercase}
-.g-card-text{font-size:12.5px;color:var(--muted);line-height:1.6}
+/* ── INLINE OIL FINDER BAR ── */
+.finder-bar{background:var(--white);border:1px solid var(--gray2);border-radius:12px;padding:24px 28px;margin:32px 0;box-shadow:var(--shadow)}
+.finder-bar-inner{max-width:1280px;margin:0 auto;padding:0 24px}
+.finder-bar-layout{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:14px;align-items:end}
+.finder-bar h3{font-family:'Montserrat',sans-serif;font-size:15px;font-weight:800;color:var(--black);margin-bottom:3px}
+.finder-bar p{font-size:12px;color:var(--text3)}
+.finder-bar-group label{display:block;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--text3);margin-bottom:6px}
+
+/* ── SECTIONS ── */
+.section{padding:64px 0}
+.container{max-width:1280px;margin:0 auto;padding:0 24px}
+.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;gap:16px}
+.section-title{font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800;color:var(--black)}
+.view-all{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:600;color:var(--gold);display:flex;align-items:center;gap:4px;white-space:nowrap;cursor:pointer;transition:color .2s}
+.view-all:hover{color:var(--gold-dark)}
 
 /* ── CATEGORIES ── */
-.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:22px}
-.cat-card{background:var(--dark2);border:1px solid var(--border2);border-radius:var(--radius);padding:26px 22px;cursor:pointer;transition:all .3s;text-decoration:none;display:block}
-.cat-card:hover{border-color:var(--gold-d);transform:translateY(-3px);box-shadow:0 14px 36px rgba(0,0,0,.4)}
-.cat-icon{font-size:28px;margin-bottom:14px;display:block}
-.cat-title{font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;color:var(--white);letter-spacing:.03em;margin-bottom:7px}
-.cat-text{font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:14px}
-.cat-lnk{font-family:'Barlow Condensed',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:4px}
-.cat-strip{background:var(--dark2);border:1px solid var(--border2);border-radius:var(--radius);padding:18px 26px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.cat-strip p{font-size:13.5px;color:var(--muted)}
-.cat-strip strong{color:var(--white)}
+.categories-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cat-card{border-radius:var(--radius);overflow:hidden;border:1.5px solid var(--gray2);cursor:pointer;transition:all .25s;background:var(--white);text-align:center}
+.cat-card:hover{border-color:var(--gold);box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.cat-img{height:100px;display:flex;align-items:center;justify-content:center;font-size:42px;position:relative;overflow:hidden}
+.cat-img-1{background:linear-gradient(135deg,#1a2a1a,#0d1a0d)}
+.cat-img-2{background:linear-gradient(135deg,#1a1520,#0d0a15)}
+.cat-img-3{background:linear-gradient(135deg,#1a1a0a,#0d0d05)}
+.cat-img-4{background:linear-gradient(135deg,#1a0a0a,#150505)}
+.cat-img-5{background:linear-gradient(135deg,#0a1a1a,#051010)}
+.cat-img-6{background:linear-gradient(135deg,#1a1210,#100a08)}
+.cat-body{padding:10px 8px 14px}
+.cat-name{font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;color:var(--black);margin-bottom:2px}
+.cat-arrow{font-size:11px;color:var(--gold);font-weight:700}
 
-/* ── BEST SELLERS ── */
-.bestsellers{background:var(--dark)}
-.tabs{display:flex;gap:3px;margin-bottom:38px;border-bottom:1px solid var(--border2)}
-.tab{font-family:'Barlow Condensed',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:9px 18px;border:none;background:none;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .2s}
-.tab.active{color:var(--gold);border-bottom-color:var(--gold)}
-.tab:hover{color:var(--white)}
-.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:38px}
+/* ── PRODUCTS ── */
+.products-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.prod-card{background:var(--white);border:1.5px solid var(--gray2);border-radius:10px;overflow:hidden;transition:all .25s;position:relative}
+.prod-card:hover{border-color:var(--gold);box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.prod-badge-wrap{position:absolute;top:10px;left:10px;z-index:2;display:flex;flex-direction:column;gap:4px}
+.prod-badge{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;padding:3px 8px;border-radius:3px;letter-spacing:.03em}
+.badge-bestseller{background:var(--gold);color:var(--black)}
+.badge-instock{background:#e8f5ee;color:var(--green)}
+.prod-wishlist{position:absolute;top:10px;right:10px;z-index:2;background:var(--white);border:1px solid var(--gray2);border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:14px;cursor:pointer;transition:all .2s;box-shadow:var(--shadow)}
+.prod-wishlist:hover{border-color:var(--gold);color:var(--gold)}
+.prod-img{height:160px;display:flex;align-items:center;justify-content:center;background:var(--gray);font-size:64px;position:relative}
+.prod-img-inner{font-size:64px;filter:drop-shadow(0 4px 12px rgba(0,0,0,.15))}
+.prod-body{padding:14px}
+.prod-name{font-family:'Montserrat',sans-serif;font-size:13.5px;font-weight:700;color:var(--black);margin-bottom:6px;line-height:1.3}
+.prod-tags{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.prod-tag{background:var(--gray);border-radius:3px;padding:2px 7px;font-size:10.5px;color:var(--text2);font-weight:500}
+.prod-fuel{font-size:11px;color:var(--text3);margin-bottom:10px}
+.prod-price{font-family:'Montserrat',sans-serif;font-size:17px;font-weight:800;color:var(--black);margin-bottom:10px}
+.prod-price span{font-size:12px;font-weight:500;color:var(--text3)}
+.btn-add-cart{width:100%;background:var(--gold);color:var(--black);font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;padding:9px;border:none;border-radius:5px;cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center;gap:6px;margin-bottom:6px}
+.btn-add-cart:hover{background:var(--gold-dark);color:#fff}
+.prod-details-link{text-align:center;font-size:12px;color:var(--gold);font-weight:600;cursor:pointer;display:block;transition:color .2s}
+.prod-details-link:hover{color:var(--gold-dark)}
 
-/* ── BRANDS ── */
-.brands-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.brand-card{border-radius:11px;overflow:hidden;border:1px solid var(--border2);transition:all .3s;background:var(--dark2);cursor:pointer}
-.brand-card:hover{border-color:var(--gold-d);transform:translateY(-4px);box-shadow:0 18px 52px rgba(0,0,0,.5)}
-.brand-hdr{padding:38px 34px 30px;position:relative;overflow:hidden}
-.bc1 .brand-hdr{background:linear-gradient(140deg,#152515 0%,#0a1a0a 100%)}
-.bc2 .brand-hdr{background:linear-gradient(140deg,#1e1800 0%,#100d00 100%)}
-.bc3 .brand-hdr{background:linear-gradient(140deg,#1e1000 0%,#0e0800 100%)}
-.brand-name-big{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:.05em;line-height:1;margin-bottom:8px}
-.bc1 .brand-name-big{color:#7ecf7e}
-.bc2 .brand-name-big{color:var(--gold)}
-.bc3 .brand-name-big{color:#d07840}
-.brand-pos{font-size:12.5px;font-weight:300;color:rgba(255,255,255,.45);line-height:1.5;max-width:250px}
-.brand-body{padding:22px 34px 30px}
-.brand-best{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
-.brand-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:22px}
-.brand-tag{font-size:11px;padding:3px 9px;border-radius:3px;border:1px solid var(--border2);color:var(--muted)}
+/* ── DISTRIBUTOR ── */
+.distributor-section{background:var(--gray);padding:52px 0}
+.dist-inner{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;align-items:center}
+.dist-left h2{font-family:'Montserrat',sans-serif;font-size:24px;font-weight:900;color:var(--black);margin-bottom:10px;line-height:1.2}
+.dist-left h2 span{color:var(--gold)}
+.dist-left p{font-size:13.5px;color:var(--text2);line-height:1.7;margin-bottom:20px}
+.btn-dark{background:var(--black);color:#fff;font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;padding:12px 22px;border:none;border-radius:6px;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.btn-dark:hover{background:var(--gold);color:var(--black)}
+.dist-cert{background:var(--white);border:1.5px solid var(--gray2);border-radius:12px;padding:28px;text-align:center;box-shadow:var(--shadow)}
+.dist-cert-logo{font-family:'Montserrat',sans-serif;font-size:22px;font-weight:900;color:var(--black);margin-bottom:4px}
+.dist-cert-logo span{color:var(--gold)}
+.dist-cert-title{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--text2);margin-bottom:14px}
+.dist-cert-body{font-size:13px;color:var(--text2);line-height:1.7;margin-bottom:16px}
+.dist-cert-seal{font-size:36px;margin-bottom:4px}
+.dist-cert-name{font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;color:var(--black)}
+.dist-right{display:flex;flex-direction:column;gap:12px}
+.dist-check{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--text2);background:var(--white);border-radius:8px;padding:12px 16px;border:1px solid var(--gray2)}
+.dist-check-icon{color:var(--gold);font-size:16px;flex-shrink:0}
+
+/* ── WHY US ── */
+.why-section{background:var(--black);padding:60px 0}
+.why-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px;gap:20px;flex-wrap:wrap}
+.why-header h2{font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800;color:#fff}
+.why-header h2 span{color:var(--gold)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:24px 20px;text-align:center;transition:all .25s}
+.why-card:hover{border-color:rgba(201,168,76,.3);background:rgba(201,168,76,.05)}
+.why-icon{font-size:32px;margin-bottom:14px}
+.why-title{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;color:#fff;margin-bottom:7px}
+.why-text{font-size:12.5px;color:rgba(255,255,255,.5);line-height:1.6}
 
 /* ── B2B ── */
-.b2b-sec{background:var(--dark);position:relative;overflow:hidden}
-.b2b-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 0% 50%,rgba(201,168,76,.05) 0%,transparent 60%)}
-.b2b-inner{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:start}
-.b2b-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.b2b-card{background:var(--dark2);border:1px solid var(--border2);border-radius:var(--radius);padding:18px;transition:border-color .3s}
-.b2b-card:hover{border-color:var(--gold-d)}
-.b2b-card-icon{font-size:20px;margin-bottom:9px}
-.b2b-card-title{font-family:'Barlow Condensed',sans-serif;font-size:14.5px;font-weight:700;color:var(--white);margin-bottom:5px;letter-spacing:.03em}
-.b2b-card-text{font-size:11.5px;color:var(--muted);line-height:1.5}
-.b2b-benefits{margin-bottom:30px}
-.b2b-ben{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid var(--border2);font-size:13.5px}
-.b2b-ben:first-child{border-top:1px solid var(--border2)}
-.b2b-ben-ic{color:var(--gold);font-size:15px;flex-shrink:0}
-.b2b-steps{display:flex;gap:0;margin-bottom:30px}
-.b2b-step{flex:1;text-align:center;position:relative}
-.b2b-step::after{content:'';position:absolute;top:15px;right:0;width:50%;height:1px;background:var(--border)}
-.b2b-step:last-child::after{display:none}
-.b2b-step-n{width:30px;height:30px;background:rgba(201,168,76,.1);border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;color:var(--gold);margin:0 auto 7px;position:relative;z-index:1}
-.b2b-step-l{font-size:10.5px;color:var(--muted);line-height:1.3}
-.b2b-login{font-size:12.5px;color:var(--muted);margin-top:11px;display:block}
-.b2b-login a{color:var(--gold);text-decoration:none}
+.b2b-section{background:var(--black);padding:0 0 60px}
+.b2b-card{background:linear-gradient(135deg,rgba(201,168,76,.1),rgba(201,168,76,.03));border:1px solid rgba(201,168,76,.2);border-radius:14px;padding:40px 48px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.b2b-left h2{font-family:'Montserrat',sans-serif;font-size:24px;font-weight:900;color:#fff;margin-bottom:10px}
+.b2b-left p{font-size:14px;color:rgba(255,255,255,.6);line-height:1.7;max-width:480px;margin-bottom:20px}
+.b2b-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-gold-outline{background:transparent;color:var(--gold);font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;padding:11px 22px;border:2px solid var(--gold);border-radius:6px;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.btn-gold-outline:hover{background:var(--gold);color:var(--black)}
+.b2b-right{display:flex;flex-direction:column;gap:10px;min-width:220px}
+.b2b-benefit{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,.7)}
+.b2b-benefit-icon{color:var(--gold);font-size:16px;flex-shrink:0}
 
-/* ── KNOWLEDGE ── */
-.knowledge{background:var(--black)}
-.articles-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.art-card{background:var(--dark2);border:1px solid var(--border2);border-radius:10px;overflow:hidden;transition:all .3s;cursor:pointer;text-decoration:none;display:flex;flex-direction:column}
-.art-card:hover{border-color:var(--gold-d);transform:translateY(-3px)}
-.art-thumb{height:110px;display:flex;align-items:center;justify-content:center;font-size:34px}
-.at1{background:linear-gradient(135deg,#1a0505,#0a0000)}
-.at2{background:linear-gradient(135deg,#0a1a0a,#000800)}
-.at3{background:linear-gradient(135deg,#0a0a1a,#000005)}
-.at4{background:linear-gradient(135deg,#1a1000,#0a0700)}
-.art-body{padding:18px;flex:1}
-.art-cat{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
-.art-title{font-size:13.5px;font-weight:600;color:var(--white);line-height:1.4;margin-bottom:9px}
-.art-read{font-size:11px;color:var(--muted)}
+/* ── ARTICLES ── */
+.articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.article-card{border:1.5px solid var(--gray2);border-radius:10px;overflow:hidden;cursor:pointer;transition:all .25s;background:var(--white)}
+.article-card:hover{border-color:var(--gold);box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.article-img{height:160px;display:flex;align-items:center;justify-content:center;font-size:44px;position:relative}
+.ai1{background:linear-gradient(135deg,#1a0808,#0a0000)}
+.ai2{background:linear-gradient(135deg,#0a1510,#030f07)}
+.ai3{background:linear-gradient(135deg,#0a0a18,#040410)}
+.article-body{padding:18px}
+.article-cat{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.article-title{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;color:var(--black);margin-bottom:8px;line-height:1.4}
+.article-meta{font-size:11.5px;color:var(--text3)}
+
+/* ── REVIEWS ── */
+.reviews-section{background:var(--gray);padding:60px 0}
+.reviews-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:16px}
+.reviews-score{display:flex;align-items:center;gap:16px}
+.reviews-score-num{font-family:'Montserrat',sans-serif;font-size:42px;font-weight:900;color:var(--black)}
+.reviews-score-right{}
+.stars{color:var(--gold);font-size:18px;letter-spacing:2px}
+.reviews-score-text{font-size:12px;color:var(--text3);margin-top:2px}
+.reviews-score-logos{display:flex;align-items:center;gap:10px;margin-top:6px}
+.reviews-logo{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;color:var(--text2)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review-card{background:var(--white);border:1.5px solid var(--gray2);border-radius:10px;padding:20px;transition:border-color .2s}
+.review-card:hover{border-color:var(--gold)}
+.review-stars{color:var(--gold);font-size:14px;margin-bottom:10px}
+.review-text{font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:14px;font-style:italic}
+.review-text::before{content:'"'}
+.review-text::after{content:'"'}
+.review-author{display:flex;align-items:center;gap:10px}
+.review-avatar{width:36px;height:36px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:14px;font-weight:800;color:var(--black);flex-shrink:0}
+.review-name{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;color:var(--black)}
+.review-city{font-size:11.5px;color:var(--text3)}
 
 /* ── FOOTER ── */
-footer{background:var(--dark2);border-top:1px solid var(--border2);padding:72px 0 0}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:44px;margin-bottom:56px}
-.footer-desc{font-size:12.5px;color:var(--muted);line-height:1.7;margin:14px 0 22px;max-width:240px}
-.footer-contacts{display:flex;flex-direction:column;gap:9px}
-.footer-contacts a{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--muted);text-decoration:none;transition:color .2s}
-.footer-contacts a:hover{color:var(--gold)}
-.footer-col h4{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--white);margin-bottom:18px}
-.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px}
-.footer-col ul a{font-size:12.5px;color:var(--muted);text-decoration:none;transition:color .2s;cursor:pointer}
+footer{background:var(--black);color:rgba(255,255,255,.7);padding:52px 0 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-logo-top{font-family:'Montserrat',sans-serif;font-size:20px;font-weight:900;color:#fff;margin-bottom:4px}
+.footer-logo-top span{color:var(--gold)}
+.footer-logo-sub{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:14px}
+.footer-desc{font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.5);margin-bottom:18px;max-width:240px}
+.footer-contacts{display:flex;flex-direction:column;gap:8px}
+.footer-contact-item{display:flex;align-items:center;gap:8px;font-size:12.5px;color:rgba(255,255,255,.5);cursor:pointer;transition:color .2s}
+.footer-contact-item:hover{color:var(--gold)}
+.footer-col h4{font-family:'Montserrat',sans-serif;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-col ul a{font-size:12.5px;color:rgba(255,255,255,.5);cursor:pointer;transition:color .2s}
 .footer-col ul a:hover{color:var(--gold)}
-.footer-bottom{border-top:1px solid var(--border2);padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.footer-bottom-txt{font-size:11.5px;color:var(--muted2)}
-.footer-legal{display:flex;gap:18px}
-.footer-legal a{font-size:11.5px;color:var(--muted2);text-decoration:none;transition:color .2s}
-.footer-legal a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.footer-bottom-text{font-size:12px;color:rgba(255,255,255,.35)}
+.footer-social{display:flex;gap:10px}
+.social-btn{width:32px;height:32px;border:1px solid rgba(255,255,255,.15);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px;cursor:pointer;transition:all .2s;color:rgba(255,255,255,.5)}
+.social-btn:hover{border-color:var(--gold);color:var(--gold)}
+.footer-bottom-links{display:flex;gap:18px}
+.footer-bottom-links a{font-size:12px;color:rgba(255,255,255,.35);cursor:pointer;transition:color .2s}
+.footer-bottom-links a:hover{color:var(--gold)}
 
-/* ════════════════════════════════════════
-   PRODUCT CARD (shared)
-════════════════════════════════════════ */
-.prod-card{background:var(--dark2);border:1px solid var(--border2);border-radius:10px;overflow:hidden;transition:all .3s;display:flex;flex-direction:column;cursor:pointer}
-.prod-card:hover{border-color:var(--gold-d);transform:translateY(-4px);box-shadow:0 18px 44px rgba(0,0,0,.5)}
-.prod-img{height:150px;background:var(--dark3);display:flex;align-items:center;justify-content:center;font-size:44px;position:relative;overflow:hidden}
-.prod-img::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 30%,rgba(201,168,76,.06) 0%,transparent 70%)}
-.prod-badge{position:absolute;top:9px;left:9px;font-family:'Barlow Condensed',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:3px 8px;border-radius:2px}
-.badge-s{background:rgba(0,180,80,.13);color:#4ecb71;border:1px solid rgba(0,180,80,.2)}
-.badge-ss{background:rgba(80,120,200,.13);color:#7ab0e8;border:1px solid rgba(80,120,200,.2)}
-.badge-m{background:rgba(180,100,0,.13);color:#e0a050;border:1px solid rgba(180,100,0,.2)}
-.stock-dot{position:absolute;top:9px;right:9px;width:7px;height:7px;border-radius:50%;background:#4ecb71;box-shadow:0 0 5px rgba(78,203,113,.5)}
-.prod-body{padding:15px;flex:1;display:flex;flex-direction:column}
-.prod-brand{font-family:'Barlow Condensed',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
-.prod-name{font-size:13.5px;font-weight:600;color:var(--white);margin-bottom:5px;line-height:1.4}
-.prod-meta{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:7px}
-.prod-tag{font-size:9.5px;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--border2);padding:2px 7px;border-radius:2px;letter-spacing:.05em}
-.prod-spec{font-size:9.5px;color:var(--muted2);margin-bottom:11px;flex:1;line-height:1.5}
-.prod-footer{border-top:1px solid var(--border2);padding-top:11px;display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
-.prod-price{font-family:'Barlow Condensed',sans-serif;font-size:21px;font-weight:700;color:var(--gold);letter-spacing:.02em}
-.prod-price small{font-size:10.5px;color:var(--muted);font-weight:400;margin-left:2px;letter-spacing:0}
-.add-cart-btn{background:var(--gold);color:var(--black);border:none;padding:7px 13px;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .2s;white-space:nowrap}
-.add-cart-btn:hover{background:var(--gold-l)}
-.ask-fit-btn{width:100%;background:none;border:1px solid var(--border2);color:var(--muted);padding:5px;border-radius:4px;font-size:10.5px;cursor:pointer;transition:all .2s;margin-top:5px;font-family:'Barlow',sans-serif}
-.ask-fit-btn:hover{border-color:var(--gold-d);color:var(--gold)}
-.prods-bottom{text-align:center;border-top:1px solid var(--border2);padding-top:38px}
-.prods-bottom p{color:var(--muted);font-size:13.5px;margin-bottom:14px}
-.btn-group{display:flex;gap:11px;justify-content:center;flex-wrap:wrap}
-
-/* ════════════════════════════════════════
-   SHOP PAGE
-════════════════════════════════════════ */
-.shop-layout{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:start}
-.shop-sidebar{background:var(--dark2);border:1px solid var(--border2);border-radius:var(--radius);padding:24px;position:sticky;top:88px}
-.filter-group{margin-bottom:28px}
-.filter-group:last-child{margin-bottom:0}
-.filter-title{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--white);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border2)}
-.filter-option{display:flex;align-items:center;gap:9px;padding:5px 0;cursor:pointer;transition:color .2s}
-.filter-option:hover .filter-label{color:var(--gold)}
-.filter-cb{width:15px;height:15px;border:1px solid var(--muted2);border-radius:3px;background:transparent;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:9px;transition:all .2s;cursor:pointer}
-.filter-cb.checked{background:var(--gold);border-color:var(--gold);color:var(--black)}
-.filter-label{font-size:12.5px;color:var(--muted);transition:color .2s}
-.filter-count{margin-left:auto;font-size:10px;color:var(--muted2);background:var(--dark3);padding:1px 6px;border-radius:10px}
-.shop-main{}
-.shop-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;gap:14px;flex-wrap:wrap}
-.shop-count{font-size:13px;color:var(--muted)}
-.shop-count strong{color:var(--white)}
-.sort-select{background:var(--dark2);border:1px solid var(--border2);color:var(--white);font-family:'Barlow',sans-serif;font-size:12.5px;padding:7px 12px;border-radius:4px;cursor:pointer;outline:none}
-.sort-select option{background:var(--dark2)}
-.shop-prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:36px}
-.pagination{display:flex;align-items:center;justify-content:center;gap:7px}
-.pg-btn{width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border2);border-radius:4px;background:none;color:var(--muted);font-size:13px;cursor:pointer;transition:all .2s;font-family:'Barlow Condensed',sans-serif;font-weight:600}
-.pg-btn:hover,.pg-btn.active{border-color:var(--gold);color:var(--gold);background:var(--gold-dim)}
-.shop-page-hero{background:var(--dark);border-bottom:1px solid var(--border2);padding:52px 0 44px}
-.shop-page-hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,4vw,54px);letter-spacing:.02em;color:var(--white);margin-bottom:10px}
-.shop-page-hero p{font-size:15px;color:var(--muted);font-weight:300}
-.search-bar{display:flex;gap:0;margin-bottom:0;max-width:420px}
-.search-input{flex:1;background:var(--dark3);border:1px solid var(--border2);border-right:none;color:var(--white);font-family:'Barlow',sans-serif;font-size:13px;padding:9px 14px;border-radius:4px 0 0 4px;outline:none;transition:border-color .2s}
-.search-input:focus{border-color:var(--gold-d)}
-.search-input::placeholder{color:var(--muted2)}
-.search-btn{background:var(--gold);color:var(--black);border:none;padding:9px 16px;border-radius:0 4px 4px 0;cursor:pointer;font-size:15px;transition:background .2s}
-.search-btn:hover{background:var(--gold-l)}
-
-/* ════════════════════════════════════════
-   PRODUCT DETAIL PAGE
-════════════════════════════════════════ */
-.pdp-breadcrumb{background:var(--dark);border-bottom:1px solid var(--border2);padding:14px 0}
-.breadcrumb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
-.breadcrumb a{color:var(--muted);text-decoration:none;cursor:pointer;transition:color .2s}
-.breadcrumb a:hover{color:var(--gold)}
-.breadcrumb span{color:var(--muted2)}
-.pdp-layout{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:56px 0;align-items:start}
-.pdp-left{}
-.pdp-main-img{background:var(--dark2);border:1px solid var(--border2);border-radius:12px;height:380px;display:flex;align-items:center;justify-content:center;font-size:90px;margin-bottom:14px;position:relative;overflow:hidden}
-.pdp-main-img::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 25% 25%,rgba(201,168,76,.07) 0%,transparent 65%)}
-.pdp-thumbs{display:flex;gap:9px}
-.pdp-thumb{width:72px;height:72px;background:var(--dark2);border:1px solid var(--border2);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:24px;cursor:pointer;transition:border-color .2s}
-.pdp-thumb:hover,.pdp-thumb.active{border-color:var(--gold)}
-.pdp-right{}
-.pdp-brand-link{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);cursor:pointer;margin-bottom:7px;display:inline-block}
-.pdp-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,3.5vw,46px);letter-spacing:.02em;line-height:1.05;color:var(--white);margin-bottom:14px}
-.pdp-short{font-size:14px;color:var(--muted);line-height:1.65;margin-bottom:22px;font-weight:300}
-.pdp-attrs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
-.pdp-attr{display:flex;flex-direction:column;align-items:center;background:var(--dark2);border:1px solid var(--border2);border-radius:6px;padding:9px 14px;min-width:70px;text-align:center}
-.pdp-attr-label{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
-.pdp-attr-val{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;color:var(--white)}
-.pdp-stock{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:#4ecb71;margin-bottom:22px}
-.pdp-stock::before{content:'';width:7px;height:7px;border-radius:50%;background:#4ecb71;box-shadow:0 0 5px rgba(78,203,113,.5)}
-.vol-selector{margin-bottom:22px}
-.vol-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:9px;font-weight:600}
-.vol-options{display:flex;gap:7px;flex-wrap:wrap}
-.vol-opt{padding:7px 16px;border:1px solid var(--border2);border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;transition:all .2s}
-.vol-opt:hover,.vol-opt.active{border-color:var(--gold);color:var(--gold);background:var(--gold-dim)}
-.pdp-price-row{display:flex;align-items:center;gap:18px;margin-bottom:22px}
-.pdp-price{font-family:'Bebas Neue',sans-serif;font-size:42px;color:var(--gold);letter-spacing:.03em}
-.pdp-price-label{font-size:11px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
-.qty-row{display:flex;align-items:center;gap:11px;margin-bottom:22px}
-.qty-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.qty-ctrl{display:flex;align-items:center;gap:0;border:1px solid var(--border2);border-radius:4px;overflow:hidden}
-.qty-btn{width:36px;height:36px;background:var(--dark3);border:none;color:var(--white);font-size:16px;cursor:pointer;transition:background .2s;display:flex;align-items:center;justify-content:center}
-.qty-btn:hover{background:var(--dark4)}
-.qty-val{width:44px;height:36px;background:var(--dark2);border:none;color:var(--white);font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;text-align:center;outline:none}
-.pdp-cta{display:flex;gap:11px;flex-wrap:wrap;margin-bottom:22px}
-.pdp-trust{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:28px}
-.pdp-trust-badge{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--muted);background:var(--dark2);border:1px solid var(--border2);border-radius:4px;padding:6px 11px}
-.pdp-trust-badge-icon{color:var(--gold);font-size:13px}
-/* Tabs */
-.pdp-tabs{margin-top:8px}
-.pdp-tab-nav{display:flex;gap:3px;border-bottom:1px solid var(--border2);margin-bottom:28px;flex-wrap:wrap}
-.pdp-tab{padding:9px 16px;border:none;background:none;font-family:'Barlow Condensed',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .2s}
-.pdp-tab.active{color:var(--gold);border-bottom-color:var(--gold)}
-.pdp-tab:hover{color:var(--white)}
-.pdp-tab-content{display:none}
-.pdp-tab-content.active{display:block}
-.spec-table{width:100%;border-collapse:collapse}
-.spec-table tr{border-bottom:1px solid var(--border2)}
-.spec-table tr:last-child{border-bottom:none}
-.spec-table td{padding:10px 14px;font-size:13px}
-.spec-table td:first-child{color:var(--muted);width:42%;font-weight:500}
-.spec-table td:last-child{color:var(--white)}
-.approval-grid{display:flex;flex-wrap:wrap;gap:9px}
-.approval-badge{background:var(--dark3);border:1px solid var(--border2);border-radius:4px;padding:7px 14px;font-size:12px;font-weight:600;color:var(--white)}
-.doc-links{display:flex;flex-direction:column;gap:11px}
-.doc-link{display:flex;align-items:center;gap:11px;background:var(--dark2);border:1px solid var(--border2);border-radius:6px;padding:14px 18px;cursor:pointer;transition:border-color .2s;text-decoration:none}
-.doc-link:hover{border-color:var(--gold-d)}
-.doc-link-icon{font-size:22px}
-.doc-link-name{font-size:13.5px;font-weight:600;color:var(--white);margin-bottom:2px}
-.doc-link-desc{font-size:11.5px;color:var(--muted)}
-.compat-box{background:var(--dark2);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
-.compat-box p{font-size:14px;color:var(--muted);margin-bottom:18px;line-height:1.65}
-.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-
-/* animations */
+/* ── ANIMATIONS ── */
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 .hero-content>*{animation:fadeUp .7s ease both}
-.hero-content>*:nth-child(1){animation-delay:.1s}
-.hero-content>*:nth-child(2){animation-delay:.2s}
-.hero-content>*:nth-child(3){animation-delay:.3s}
-.hero-content>*:nth-child(4){animation-delay:.4s}
-.hero-content>*:nth-child(5){animation-delay:.5s}
-.b1{animation:float 6s ease-in-out infinite}
-.b2{animation:float 6s ease-in-out infinite;animation-delay:1.2s}
-.b3{animation:float 6s ease-in-out infinite;animation-delay:2.4s}
+.hero-content>*:nth-child(1){animation-delay:.05s}
+.hero-content>*:nth-child(2){animation-delay:.15s}
+.hero-content>*:nth-child(3){animation-delay:.25s}
+.hero-content>*:nth-child(4){animation-delay:.35s}
+.hero-content>*:nth-child(5){animation-delay:.45s}
+.hero-finder{animation:fadeUp .7s ease .2s both}
 
-/* Mobile sticky bar */
-.mobile-bar{display:none;position:fixed;bottom:0;left:0;right:0;background:rgba(14,14,18,.97);border-top:1px solid var(--border2);z-index:300;padding:8px 0 calc(8px + env(safe-area-inset-bottom))}
-.mobile-bar-inner{display:flex;justify-content:space-around;align-items:center}
-.mb-btn{display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;background:none;border:none;color:var(--muted);font-size:10px;letter-spacing:.05em;transition:color .2s;font-family:'Barlow',sans-serif}
-.mb-btn:hover,.mb-btn.active{color:var(--gold)}
-.mb-icon{font-size:19px}
-
+@media(max-width:1024px){
+  .categories-grid{grid-template-columns:repeat(3,1fr)}
+  .products-grid{grid-template-columns:repeat(3,1fr)}
+  .finder-bar-layout{grid-template-columns:1fr 1fr;gap:12px}
+}
 @media(max-width:768px){
-  .topbar-left span:not(:first-child){display:none}
   nav{display:none}
-  .btn-help{display:none}
-  .mobile-bar{display:block}
-  .hero-inner{grid-template-columns:1fr;gap:0}
-  .hero-visual{display:none}
-  .qa-grid{grid-template-columns:1fr}
-  .qa-card{border-right:none;border-bottom:1px solid var(--border2)}
-  .genuine-inner,.b2b-inner{grid-template-columns:1fr;gap:40px}
-  .cat-grid{grid-template-columns:repeat(2,1fr)}
-  .prod-grid,.shop-prod-grid{grid-template-columns:repeat(2,1fr)}
-  .brands-grid{grid-template-columns:1fr}
-  .articles-grid{grid-template-columns:repeat(2,1fr)}
-  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
-  .shop-layout{grid-template-columns:1fr}
-  .shop-sidebar{position:static}
-  .pdp-layout{grid-template-columns:1fr;gap:32px}
-  body{padding-bottom:64px}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-finder{display:none}
+  .trust-strip-inner{grid-template-columns:repeat(2,1fr)}
+  .categories-grid{grid-template-columns:repeat(2,1fr)}
+  .products-grid{grid-template-columns:repeat(2,1fr)}
+  .dist-inner{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .b2b-card{grid-template-columns:1fr;gap:24px}
+  .articles-grid{grid-template-columns:1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:24px}
 }
 </style>
 </head>
@@ -425,13 +301,12 @@ footer{background:var(--dark2);border-top:1px solid var(--border2);padding:72px 
 <div class="topbar">
   <div class="topbar-inner">
     <div class="topbar-left">
-      <a href="tel:+37400000000">📞 +374 00 000 000</a>
-      <a href="#">💬 WhatsApp</a>
-      <span>🚚 Delivery across Armenia</span>
-      <span>✓ 100% Genuine</span>
+      👥 For garages, resellers & fleets: special wholesale pricing available.
+      <span class="topbar-cta">Apply for partner access →</span>
     </div>
-    <div class="lang-sw">
-      <span class="active">EN</span><span>ՀՅ</span><span>РУ</span>
+    <div style="display:flex;align-items:center;gap:14px;font-size:12px;color:rgba(255,255,255,.6)">
+      <span>📞 +374 00 000 000</span>
+      <span>💬 WhatsApp</span>
     </div>
   </div>
 </div>
@@ -439,279 +314,358 @@ footer{background:var(--dark2);border-top:1px solid var(--border2);padding:72px 
 <!-- HEADER -->
 <header>
   <div class="header-inner">
-    <a class="logo" onclick="showPage('home')">
-      <span class="logo-top">PLATINUM OIL</span>
-      <span class="logo-sub">Genuine Lubricants · Armenia</span>
+    <a href="#" class="logo">
+      <div class="logo-top">PLATINUM<span> OIL</span></div>
+      <div class="logo-sub">Genuine Lubricants · Armenia</div>
     </a>
     <nav>
-      <a onclick="showPage('shop')">Shop</a>
-      <a href="#">Brands</a>
-      <a href="#">Find My Oil</a>
-      <a href="#">For Business</a>
-      <a href="#">Guarantee</a>
-      <a href="#">Knowledge</a>
+      <a href="#">Shop <span class="nav-arrow">▾</span></a>
+      <a href="#">For Your Car <span class="nav-arrow">▾</span></a>
+      <a href="#">Wholesale / Partners</a>
+      <a href="#">Blog</a>
       <a href="#">Contact</a>
     </nav>
-    <div class="hdr-actions">
-      <button class="icon-btn">🔍</button>
+    <div class="header-search">
+      <input type="text" placeholder="Search for products, oils...">
+      <button>🔍</button>
+    </div>
+    <div class="header-actions">
+      <button class="lang-btn">🇦🇲 Հայերեն ▾</button>
       <button class="icon-btn">👤</button>
-      <button class="icon-btn">🛒<span class="cart-count" id="cartCount">0</span></button>
-      <button class="btn-help">💬 Need help?</button>
+      <button class="icon-btn" style="position:relative">🛒<span class="cart-badge">0</span></button>
     </div>
   </div>
 </header>
 
-<!-- ════════════════ HOME PAGE ════════════════ -->
-<div id="page-home" class="page active">
-
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
+  <div class="hero-bg-img"></div>
   <div class="hero-inner">
     <div class="hero-content">
-      <div class="hero-eyebrow">Platinum Oil · Armenia</div>
-      <h1>Genuine Lubricants for <em>Cars, Fleets & Auto Services</em></h1>
-      <p class="hero-sub">Buy Castrol, Lotos Oil and Royal Super products online with expert support, fast delivery and wholesale access across Armenia.</p>
+      <div class="hero-eyebrow">Genuine Lubricants · Certified Supply · Armenia</div>
+      <h1>Find the right oil<br>for your car<br><em>in seconds.</em></h1>
+      <p class="hero-sub">Platinum Oil distributor in Armenia.<br>Genuine oils, expert support, and fast delivery nationwide.</p>
       <div class="hero-btns">
-        <button class="btn-primary" onclick="showPage('shop')">🛒 Shop Oils</button>
-        <button class="btn-sec">🔍 Find the Right Oil</button>
-        <button class="btn-gold-out">🏢 Apply for Wholesale</button>
+        <button class="btn-gold" onclick="document.getElementById('finderBar').scrollIntoView({behavior:'smooth'})">🔍 Find Oil for Your Car</button>
+        <button class="btn-outline-white" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">🛒 Shop All Oils</button>
       </div>
-      <div class="trust-row">
-        <div class="trust-badge"><div class="trust-icon">✓</div>Genuine Products</div>
-        <div class="trust-badge"><div class="trust-icon">👨‍🔧</div>Expert Support</div>
-        <div class="trust-badge"><div class="trust-icon">🏢</div>Retail & Wholesale</div>
-        <div class="trust-badge"><div class="trust-icon">🚚</div>Delivery in Armenia</div>
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <div class="hero-trust-icon">✓</div>
+          <div class="hero-trust-text"><strong>100% Genuine Products</strong><span>Original oils only</span></div>
+        </div>
+        <div class="hero-trust-item">
+          <div class="hero-trust-icon">🚚</div>
+          <div class="hero-trust-text"><strong>Fast Delivery</strong><span>1–2 business days</span></div>
+        </div>
+        <div class="hero-trust-item">
+          <div class="hero-trust-icon">🛡️</div>
+          <div class="hero-trust-text"><strong>Verified Supply</strong><span>Trusted channels</span></div>
+        </div>
+        <div class="hero-trust-item">
+          <div class="hero-trust-icon">👨‍🔧</div>
+          <div class="hero-trust-text"><strong>Expert Support</strong><span>From oil to engine care</span></div>
+        </div>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="bottles">
-        <div class="bottle b1">
-          <div class="bottle-cap" style="width:46px;height:30px"></div>
-          <div class="bottle-wrap">
-            <div class="bottle-shine"></div>
-            <div class="bottle-label">
-              <div class="bottle-brand">CASTROL</div>
-              <div class="bottle-name">EDGE Long Life</div>
-              <div class="bottle-visc">5W-30</div>
-              <div class="bottle-type">Fully Synthetic</div>
-            </div>
-            <div class="bottle-glow"></div>
-          </div>
+    <!-- Finder card in hero -->
+    <div class="hero-finder">
+      <h3>Find the right oil for your car</h3>
+      <p>Choose your car details and get a quick recommendation.</p>
+      <div class="finder-steps">
+        <div>
+          <div class="finder-step-label"><div class="finder-step-num">1</div> Brand</div>
+          <select class="finder-select">
+            <option>Select brand</option>
+            <option>Toyota</option><option>BMW</option><option>Mercedes-Benz</option>
+            <option>Volkswagen</option><option>Audi</option><option>Hyundai</option>
+            <option>Kia</option><option>Nissan</option><option>Honda</option><option>Other</option>
+          </select>
         </div>
-        <div class="bottle b2">
-          <div class="bottle-cap" style="width:42px;height:27px"></div>
-          <div class="bottle-wrap">
-            <div class="bottle-shine"></div>
-            <div class="bottle-label">
-              <div class="bottle-brand">LOTOS</div>
-              <div class="bottle-name">Synthetic Plus</div>
-              <div class="bottle-visc">5W-40</div>
-              <div class="bottle-type">Fully Synthetic</div>
-            </div>
-            <div class="bottle-glow"></div>
-          </div>
+        <div>
+          <div class="finder-step-label"><div class="finder-step-num">2</div> Model</div>
+          <select class="finder-select"><option>Select model</option></select>
         </div>
-        <div class="bottle b3">
-          <div class="bottle-cap" style="width:38px;height:24px"></div>
-          <div class="bottle-wrap">
-            <div class="bottle-shine"></div>
-            <div class="bottle-label">
-              <div class="bottle-brand">ROYAL</div>
-              <div class="bottle-name">Super Premium</div>
-              <div class="bottle-visc">10W-40</div>
-              <div class="bottle-type">Semi-Synthetic</div>
-            </div>
-            <div class="bottle-glow"></div>
-          </div>
+        <div>
+          <div class="finder-step-label"><div class="finder-step-num">3</div> Engine</div>
+          <select class="finder-select"><option>Select engine</option></select>
         </div>
       </div>
-      <div class="float-badge fb1">
-        <div class="fb-icon">✓</div>
-        <div><div class="fb-label">Product Status</div><div class="fb-val">100% Genuine · Verified</div></div>
-      </div>
-      <div class="float-badge fb2">
-        <div class="fb-icon">🚚</div>
-        <div><div class="fb-label">Fast Delivery</div><div class="fb-val">Across Armenia</div></div>
+      <button class="btn-finder" onclick="window.location.href='find-my-oil.html'">Get Recommendation →</button>
+      <div class="finder-tags">
+        <span class="finder-tag">Accurate recommendation</span>
+        <span class="finder-tag">Engine protection</span>
+        <span class="finder-tag">Longer engine life</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- QUICK ACTIONS -->
-<div class="quick-actions">
-  <div class="container">
-    <div class="qa-grid">
-      <div class="qa-card" onclick="showPage('shop')">
-        <div class="qa-num">01</div>
-        <span class="qa-icon">🔧</span>
-        <div class="qa-title">I know what oil I need</div>
-        <div class="qa-text">Shop by brand, viscosity or category and order directly.</div>
-        <button class="qa-link">Browse Products →</button>
-      </div>
-      <div class="qa-card">
-        <div class="qa-num">02</div>
-        <span class="qa-icon">🚗</span>
-        <div class="qa-title">I'm not sure what fits my car</div>
-        <div class="qa-text">Send your car details and our specialist will recommend the right oil.</div>
-        <button class="qa-link">Find My Oil →</button>
-      </div>
-      <div class="qa-card">
-        <div class="qa-num">03</div>
-        <span class="qa-icon">🏢</span>
-        <div class="qa-title">I buy for business</div>
-        <div class="qa-text">Get wholesale prices and fast repeat ordering for your auto service, fleet or shop.</div>
-        <button class="qa-link">B2B Access →</button>
-      </div>
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-strip-inner">
+    <div class="trust-item">
+      <div class="trust-item-icon">✓</div>
+      <div><div class="trust-item-title">100% Genuine Products</div><div class="trust-item-text">Original Castrol, Lotos & Royal Super oils</div></div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-item-icon">🚚</div>
+      <div><div class="trust-item-title">Fast Delivery Across Armenia</div><div class="trust-item-text">1–2 business days nationwide</div></div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-item-icon">🛡️</div>
+      <div><div class="trust-item-title">Verified Supply Channels</div><div class="trust-item-text">Quality & import controlled</div></div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-item-icon">👨‍🔧</div>
+      <div><div class="trust-item-title">Expert Support</div><div class="trust-item-text">From oil to engine care</div></div>
     </div>
   </div>
 </div>
 
-<!-- GENUINE GUARANTEE -->
-<section class="genuine">
-  <div class="genuine-bg"></div>
-  <div class="container">
-    <div class="genuine-inner">
+<!-- INLINE OIL FINDER BAR -->
+<div class="container" id="finderBar">
+  <div class="finder-bar">
+    <div class="finder-bar-layout">
       <div>
-        <div class="sec-label">Authenticity First</div>
-        <div class="genuine-hl">100% Genuine. <span>No Fake Oil. No Risk.</span></div>
-        <p class="genuine-sub">Buy Castrol, Lotos Oil and Royal Super with confidence. Platinum Oil provides verified products, clear product details, technical documents and expert support before you order.</p>
-        <div class="genuine-btns">
-          <button class="btn-primary">Learn About Guarantee</button>
-          <button class="btn-sec">Ask an Expert</button>
-        </div>
+        <h3>Find the right oil for your car</h3>
+        <p>Choose your car details and get a quick recommendation.</p>
       </div>
-      <div class="g-cards">
-        <div class="g-card"><div class="g-card-icon">🔍</div><div class="g-card-title">Verified Supply</div><p class="g-card-text">Trusted supply channels with traceable product information.</p></div>
-        <div class="g-card"><div class="g-card-icon">📋</div><div class="g-card-title">Real Product Details</div><p class="g-card-text">See photos, viscosity, approvals and specifications before buying.</p></div>
-        <div class="g-card"><div class="g-card-icon">📄</div><div class="g-card-title">Technical Documents</div><p class="g-card-text">Access TDS and SDS documents where available for every product.</p></div>
-        <div class="g-card"><div class="g-card-icon">👨‍🔧</div><div class="g-card-title">Expert Support</div><p class="g-card-text">Our specialist confirms the right oil before your purchase.</p></div>
+      <div class="finder-bar-group">
+        <label>1. Brand</label>
+        <select class="finder-select">
+          <option>Select brand</option>
+          <option>Toyota</option><option>BMW</option><option>Mercedes-Benz</option>
+          <option>Volkswagen</option><option>Audi</option><option>Hyundai</option><option>Other</option>
+        </select>
+      </div>
+      <div class="finder-bar-group">
+        <label>2. Model</label>
+        <select class="finder-select"><option>Select model</option></select>
+      </div>
+      <div class="finder-bar-group">
+        <label>3. Engine</label>
+        <select class="finder-select"><option>Select engine</option></select>
+      </div>
+      <div class="finder-bar-group">
+        <button class="btn-gold" style="white-space:nowrap;padding:11px 20px" onclick="window.location.href='find-my-oil.html'">Get Recommendation →</button>
       </div>
     </div>
+    <div style="display:flex;gap:20px;margin-top:14px;flex-wrap:wrap">
+      <span class="finder-tag" style="font-size:12px">✓ Accurate recommendation</span>
+      <span class="finder-tag" style="font-size:12px">✓ Engine protection</span>
+      <span class="finder-tag" style="font-size:12px">✓ Better performance</span>
+      <span class="finder-tag" style="font-size:12px">✓ Longer engine life</span>
+    </div>
   </div>
-</section>
+</div>
 
 <!-- CATEGORIES -->
-<section style="background:var(--black);padding:90px 0">
+<section class="section" style="padding-top:20px">
   <div class="container">
-    <div class="sec-header">
-      <div class="sec-label">Product Range</div>
-      <div class="sec-title">Shop by Category</div>
-      <p class="sec-sub">Find the right lubricant by application, vehicle type or product category.</p>
+    <div class="section-header">
+      <div class="section-title">Shop by Category</div>
     </div>
-    <div class="cat-grid">
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">⚙️</span><div class="cat-title">Engine Oils</div><p class="cat-text">Petrol, diesel, hybrid and modern passenger vehicles.</p><div class="cat-lnk">View Engine Oils →</div></a>
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">🔄</span><div class="cat-title">Transmission Oils</div><p class="cat-text">Automatic and manual transmission fluids.</p><div class="cat-lnk">View Transmission Oils →</div></a>
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">⚡</span><div class="cat-title">Gear Oils</div><p class="cat-text">Differentials, gearboxes and heavy-duty gear systems.</p><div class="cat-lnk">View Gear Oils →</div></a>
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">🚛</span><div class="cat-title">Truck Oils</div><p class="cat-text">Heavy-duty oils for trucks, buses and fleets.</p><div class="cat-lnk">View Truck Oils →</div></a>
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">🌡️</span><div class="cat-title">Coolants</div><p class="cat-text">Temperature protection and corrosion resistance.</p><div class="cat-lnk">View Coolants →</div></a>
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">🔴</span><div class="cat-title">Brake Fluids</div><p class="cat-text">Reliable braking performance and safety.</p><div class="cat-lnk">View Brake Fluids →</div></a>
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">🏭</span><div class="cat-title">Industrial Oils</div><p class="cat-text">Factories, machinery and industrial equipment.</p><div class="cat-lnk">View Industrial Oils →</div></a>
-      <a class="cat-card" onclick="showPage('shop')"><span class="cat-icon">🧰</span><div class="cat-title">Greases & Care</div><p class="cat-text">Greases, additives and maintenance products.</p><div class="cat-lnk">View Products →</div></a>
-    </div>
-    <div class="cat-strip" style="margin-top:12px">
-      <p><strong>Not sure which category you need?</strong> Send your car details and our specialist will help.</p>
-      <button class="btn-gold-out">Find My Oil →</button>
-    </div>
-  </div>
-</section>
-
-<!-- BEST SELLERS -->
-<section class="bestsellers">
-  <div class="container">
-    <div class="sec-header">
-      <div class="sec-label">Top Products</div>
-      <div class="sec-title">Best-Selling Lubricants</div>
-      <p class="sec-sub">Popular oils trusted by drivers, auto services and businesses across Armenia.</p>
-    </div>
-    <div class="tabs">
-      <button class="tab active" onclick="switchTab(this)">All</button>
-      <button class="tab" onclick="switchTab(this)">Passenger Cars</button>
-      <button class="tab" onclick="switchTab(this)">Trucks</button>
-      <button class="tab" onclick="switchTab(this)">Wholesale</button>
-    </div>
-    <div class="prod-grid" id="homeProdGrid"></div>
-    <div class="prods-bottom">
-      <p>Can't find the right product? Send us your car details and we'll help you choose.</p>
-      <div class="btn-group">
-        <button class="btn-primary" onclick="showPage('shop')">View All Products</button>
-        <button class="btn-sec">Find My Oil</button>
+    <div class="categories-grid">
+      <div class="cat-card">
+        <div class="cat-img cat-img-1">⚙️</div>
+        <div class="cat-body"><div class="cat-name">Engine Oils</div><div class="cat-arrow">→</div></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img cat-img-2">🔄</div>
+        <div class="cat-body"><div class="cat-name">Transmission Oils</div><div class="cat-arrow">→</div></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img cat-img-3">🏍️</div>
+        <div class="cat-body"><div class="cat-name">Motorcycle Oils</div><div class="cat-arrow">→</div></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img cat-img-4">🚛</div>
+        <div class="cat-body"><div class="cat-name">Truck & Heavy Duty</div><div class="cat-arrow">→</div></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img cat-img-5">🌡️</div>
+        <div class="cat-body"><div class="cat-name">Coolants & Fluids</div><div class="cat-arrow">→</div></div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img cat-img-6">🏭</div>
+        <div class="cat-body"><div class="cat-name">Industrial Lubricants</div><div class="cat-arrow">→</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- BRANDS -->
-<section style="background:var(--black);padding:90px 0">
+<!-- POPULAR PRODUCTS -->
+<section class="section" style="padding-top:8px" id="products">
   <div class="container">
-    <div class="sec-header">
-      <div class="sec-label">Our Brands</div>
-      <div class="sec-title">Trusted Brands for Every Need</div>
-      <p class="sec-sub">Choose from Castrol, Lotos Oil and Royal Super for passenger cars, trucks, fleets and industrial use.</p>
+    <div class="section-header">
+      <div class="section-title">Popular Products</div>
+      <a class="view-all" onclick="window.location.href='platinum-oil-website.html'">View all products →</a>
     </div>
-    <div class="brands-grid">
-      <div class="brand-card bc1"><div class="brand-hdr"><div class="brand-name-big">CASTROL</div><p class="brand-pos">Premium performance lubricants for modern engines and professional service centers.</p></div><div class="brand-body"><div class="brand-best">Best For</div><div class="brand-tags"><span class="brand-tag">Premium Cars</span><span class="brand-tag">Modern Engines</span><span class="brand-tag">Auto Services</span><span class="brand-tag">High Performance</span></div><button class="btn-sec" style="font-size:12px;padding:9px 18px" onclick="showPage('shop')">View Castrol Products →</button></div></div>
-      <div class="brand-card bc2"><div class="brand-hdr"><div class="brand-name-big">LOTOS OIL</div><p class="brand-pos">Reliable European lubricants for everyday vehicles, transport and professional maintenance.</p></div><div class="brand-body"><div class="brand-best">Best For</div><div class="brand-tags"><span class="brand-tag">Daily-Use Cars</span><span class="brand-tag">Fleets</span><span class="brand-tag">Trucks</span><span class="brand-tag">Price-Quality</span></div><button class="btn-sec" style="font-size:12px;padding:9px 18px" onclick="showPage('shop')">View Lotos Products →</button></div></div>
-      <div class="brand-card bc3"><div class="brand-hdr"><div class="brand-name-big">ROYAL SUPER</div><p class="brand-pos">Practical lubricant solutions for value-focused drivers, garages and wholesale buyers.</p></div><div class="brand-body"><div class="brand-best">Best For</div><div class="brand-tags"><span class="brand-tag">Budget Drivers</span><span class="brand-tag">Small Garages</span><span class="brand-tag">Resellers</span><span class="brand-tag">B2B Volume</span></div><button class="btn-sec" style="font-size:12px;padding:9px 18px" onclick="showPage('shop')">View Royal Super →</button></div></div>
+    <div class="products-grid" id="prodGrid"></div>
+  </div>
+</section>
+
+<!-- DISTRIBUTOR -->
+<section class="distributor-section">
+  <div class="container">
+    <div class="dist-inner">
+      <div class="dist-left">
+        <h2>Verified Lubricant Supply<br><span>in Armenia</span></h2>
+        <p>We source Castrol, Lotos Oil and Royal Super products through trusted channels and keep product information clear and traceable. All oils are 100% genuine and imported through verified supply chains.</p>
+        <button class="btn-dark">View supply details →</button>
+      </div>
+      <div class="dist-cert">
+        <div class="dist-cert-logo">PLATINUM <span>OIL</span></div>
+        <div class="dist-cert-title">Verified Supplier</div>
+        <div class="dist-cert-body">This confirms that Platinum Oil Armenia operates as a verified supplier of Castrol, Lotos Oil and Royal Super lubricants in Armenia.</div>
+        <div class="dist-cert-seal">🏅</div>
+        <div class="dist-cert-name">Platinum Oil Armenia LLC</div>
+      </div>
+      <div class="dist-right">
+        <div class="dist-check"><span class="dist-check-icon">✓</span>Verified supply channels</div>
+        <div class="dist-check"><span class="dist-check-icon">✓</span>Genuine products guarantee</div>
+        <div class="dist-check"><span class="dist-check-icon">✓</span>Official import & quality control</div>
+        <div class="dist-check"><span class="dist-check-icon">✓</span>Trusted by thousands of drivers</div>
+        <div class="dist-check"><span class="dist-check-icon">✓</span>Technical documents available</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section">
+  <div class="container">
+    <div class="why-header">
+      <h2>Why drivers choose <span>Platinum Oil Armenia?</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🛡️</div>
+        <div class="why-title">Genuine & Premium Quality</div>
+        <div class="why-text">100% original lubricants from verified supply channels for maximum engine protection.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🚚</div>
+        <div class="why-title">Fast Delivery</div>
+        <div class="why-text">1–2 business days delivery anywhere in Armenia. Same-day for Yerevan orders.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">👨‍🔧</div>
+        <div class="why-title">Expert Advice</div>
+        <div class="why-text">Our specialists help you choose the right oil for your car — AI powered + human verified.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🔒</div>
+        <div class="why-title">Secure Shopping</div>
+        <div class="why-text">Safe payments and a smooth shopping experience with full order tracking.</div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- B2B -->
-<section class="b2b-sec">
-  <div class="b2b-bg"></div>
+<section class="b2b-section">
   <div class="container">
-    <div class="b2b-inner">
-      <div>
-        <div class="sec-label">Wholesale Access</div>
-        <div class="sec-title">Wholesale Supply for Your Business</div>
-        <p class="sec-sub" style="margin-bottom:28px">Personal prices, fast repeat ordering, technical support and special offers for your auto service, fleet or company.</p>
-        <div class="b2b-benefits">
-          <div class="b2b-ben"><span class="b2b-ben-ic">💰</span><span>Personal wholesale prices for your business tier</span></div>
-          <div class="b2b-ben"><span class="b2b-ben-ic">⚡</span><span>Fast repeat orders — reorder with one click</span></div>
-          <div class="b2b-ben"><span class="b2b-ben-ic">📋</span><span>Order history and invoice downloads</span></div>
-          <div class="b2b-ben"><span class="b2b-ben-ic">🎁</span><span>Special offers and priority product availability</span></div>
-          <div class="b2b-ben"><span class="b2b-ben-ic">👤</span><span>Assigned sales manager for your account</span></div>
-          <div class="b2b-ben"><span class="b2b-ben-ic">🔧</span><span>Technical support from lubricant specialists</span></div>
+    <div class="b2b-card">
+      <div class="b2b-left">
+        <h2>Are you a garage, shop, or fleet owner?</h2>
+        <p>Get special wholesale pricing, bulk order benefits, and priority delivery for your business. Approved B2B clients get personal prices, assigned manager and fast reordering.</p>
+        <div class="b2b-btns">
+          <button class="btn-gold">Apply for wholesale access →</button>
+          <button class="btn-gold-outline">👤 B2B Login</button>
         </div>
-        <div class="b2b-steps">
-          <div class="b2b-step"><div class="b2b-step-n">1</div><div class="b2b-step-l">Apply<br>Online</div></div>
-          <div class="b2b-step"><div class="b2b-step-n">2</div><div class="b2b-step-l">Manager<br>Reviews</div></div>
-          <div class="b2b-step"><div class="b2b-step-n">3</div><div class="b2b-step-l">Tier<br>Assigned</div></div>
-          <div class="b2b-step"><div class="b2b-step-n">4</div><div class="b2b-step-l">Login &<br>Order</div></div>
-        </div>
-        <div style="display:flex;gap:11px;flex-wrap:wrap">
-          <button class="btn-primary">Apply for B2B Account</button>
-          <button class="btn-sec">View Benefits</button>
-        </div>
-        <span class="b2b-login">Already have an account? <a href="#">Login here</a></span>
       </div>
-      <div class="b2b-grid">
-        <div class="b2b-card"><div class="b2b-card-icon">🔧</div><div class="b2b-card-title">Auto Services</div><p class="b2b-card-text">Order engine oils and service products with personal wholesale prices.</p></div>
-        <div class="b2b-card"><div class="b2b-card-icon">🔄</div><div class="b2b-card-title">Oil Change Points</div><p class="b2b-card-text">Fast repeat ordering for daily-use products.</p></div>
-        <div class="b2b-card"><div class="b2b-card-icon">🚛</div><div class="b2b-card-title">Fleets</div><p class="b2b-card-text">Supply for taxis, delivery companies and transport fleets.</p></div>
-        <div class="b2b-card"><div class="b2b-card-icon">🏪</div><div class="b2b-card-title">Resellers & Shops</div><p class="b2b-card-text">Wholesale pricing for auto parts shops and resellers.</p></div>
-        <div class="b2b-card"><div class="b2b-card-icon">🏭</div><div class="b2b-card-title">Factories</div><p class="b2b-card-text">Industrial lubricants and technical supply support.</p></div>
-        <div class="b2b-card"><div class="b2b-card-icon">🚜</div><div class="b2b-card-title">Agricultural</div><p class="b2b-card-text">Lubricants for tractors and heavy-duty equipment.</p></div>
+      <div class="b2b-right">
+        <div class="b2b-benefit"><span class="b2b-benefit-icon">💰</span>Personal wholesale prices</div>
+        <div class="b2b-benefit"><span class="b2b-benefit-icon">⚡</span>Fast repeat ordering</div>
+        <div class="b2b-benefit"><span class="b2b-benefit-icon">📋</span>Order history & invoices</div>
+        <div class="b2b-benefit"><span class="b2b-benefit-icon">👤</span>Assigned sales manager</div>
+        <div class="b2b-benefit"><span class="b2b-benefit-icon">🔧</span>Technical support</div>
+        <div class="b2b-benefit"><span class="b2b-benefit-icon">🎁</span>Special offers & priority stock</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- KNOWLEDGE -->
-<section class="knowledge">
+<!-- ARTICLES -->
+<section class="section">
   <div class="container">
-    <div class="sec-header">
-      <div class="sec-label">Knowledge Center</div>
-      <div class="sec-title">Learn Before You Buy</div>
-      <p class="sec-sub">Expert guides and oil comparisons for Armenian drivers and professionals.</p>
+    <div class="section-header">
+      <div class="section-title">Latest Guides & Articles</div>
+      <a class="view-all">View all articles →</a>
     </div>
     <div class="articles-grid">
-      <a class="art-card"><div class="art-thumb at1">⚠️</div><div class="art-body"><div class="art-cat">Authenticity</div><div class="art-title">How to detect fake engine oil — complete guide</div><div class="art-read">5 min read</div></div></a>
-      <a class="art-card"><div class="art-thumb at2">🔬</div><div class="art-body"><div class="art-cat">Oil Guide</div><div class="art-title">5W-30 vs 5W-40: what is the difference?</div><div class="art-read">4 min read</div></div></a>
-      <a class="art-card"><div class="art-thumb at3">🚗</div><div class="art-body"><div class="art-cat">Vehicle Guide</div><div class="art-title">Best oil for Toyota, BMW, Mercedes in Armenia</div><div class="art-read">6 min read</div></div></a>
-      <a class="art-card"><div class="art-thumb at4">⏱️</div><div class="art-body"><div class="art-cat">Maintenance</div><div class="art-title">When should you change your engine oil?</div><div class="art-read">3 min read</div></div></a>
+      <div class="article-card">
+        <div class="article-img ai1">🛢️</div>
+        <div class="article-body">
+          <div class="article-cat">Engine Care</div>
+          <div class="article-title">How to choose the right engine oil for your car</div>
+          <div class="article-meta">May 20, 2024</div>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="article-img ai2">🔧</div>
+        <div class="article-body">
+          <div class="article-cat">Maintenance</div>
+          <div class="article-title">5 signs your car needs an oil change right now</div>
+          <div class="article-meta">May 10, 2024</div>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="article-img ai3">☀️</div>
+        <div class="article-body">
+          <div class="article-cat">Tips & Advice</div>
+          <div class="article-title">Summer driving tips for your engine — stay protected</div>
+          <div class="article-meta">May 2, 2024</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <div class="container">
+    <div class="reviews-header">
+      <div class="reviews-score">
+        <div class="reviews-score-num">4.9</div>
+        <div class="reviews-score-right">
+          <div class="stars">★★★★★</div>
+          <div class="reviews-score-text">based on 320+ reviews</div>
+          <div class="reviews-score-logos">
+            <span class="reviews-logo">G Google</span>
+            <span class="reviews-logo">f facebook</span>
+          </div>
+        </div>
+      </div>
+      <a class="view-all">View all reviews →</a>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">Excellent service and genuine products. My engine runs smoother than ever with Castrol EDGE.</div>
+        <div class="review-author">
+          <div class="review-avatar">A</div>
+          <div><div class="review-name">Arthur M.</div><div class="review-city">Yerevan</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">Fast delivery and great support. Highly recommended for every car owner in Armenia.</div>
+        <div class="review-author">
+          <div class="review-avatar">G</div>
+          <div><div class="review-name">Gagik H.</div><div class="review-city">Gyumri</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">I trust Platinum Oil for quality and performance. Best oils in Armenia, genuine every time.</div>
+        <div class="review-author">
+          <div class="review-avatar">D</div>
+          <div><div class="review-name">David S.</div><div class="review-city">Vanadzor</div></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -721,398 +675,114 @@ footer{background:var(--dark2);border-top:1px solid var(--border2);padding:72px 
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="logo" onclick="showPage('home')"><span class="logo-top">PLATINUM OIL</span><span class="logo-sub">Genuine Lubricants · Armenia</span></a>
-        <p class="footer-desc">Genuine lubricants for drivers, auto services, fleets and industrial clients across Armenia.</p>
+        <div class="footer-logo-top">PLATINUM <span>OIL</span></div>
+        <div class="footer-logo-sub">Genuine Lubricants · Armenia</div>
+        <p class="footer-desc">Official supplier of Castrol, Lotos Oil and Royal Super lubricants in Armenia. Genuine products, expert support, fast delivery.</p>
         <div class="footer-contacts">
-          <a href="tel:+37400000000">📞 +374 00 000 000</a>
-          <a href="#">💬 WhatsApp</a>
-          <a href="#">✉️ info@platinumoil.am</a>
-          <a href="#">📍 Yerevan, Armenia</a>
-          <a href="#">🕐 Mon–Sat: 09:00 – 19:00</a>
+          <div class="footer-contact-item">📞 +374 00 000 000</div>
+          <div class="footer-contact-item">💬 WhatsApp</div>
+          <div class="footer-contact-item">✉️ info@platinumoil.am</div>
+          <div class="footer-contact-item">📍 Yerevan, Armenia</div>
+          <div class="footer-contact-item">🕐 Mon–Sat: 09:00 – 19:00</div>
         </div>
       </div>
-      <div class="footer-col"><h4>Shop</h4><ul><li><a onclick="showPage('shop')">Engine Oils</a></li><li><a onclick="showPage('shop')">Transmission Oils</a></li><li><a onclick="showPage('shop')">Truck Oils</a></li><li><a onclick="showPage('shop')">Coolants</a></li><li><a onclick="showPage('shop')">Brake Fluids</a></li><li><a onclick="showPage('shop')">Industrial Oils</a></li></ul></div>
-      <div class="footer-col"><h4>Brands</h4><ul><li><a>Castrol</a></li><li><a>Lotos Oil</a></li><li><a>Royal Super Oil</a></li></ul><h4 style="margin-top:20px">Business</h4><ul><li><a>For Business</a></li><li><a>B2B Registration</a></li></ul></div>
-      <div class="footer-col"><h4>Information</h4><ul><li><a>Genuine Guarantee</a></li><li><a>Find My Oil</a></li><li><a>Knowledge Center</a></li><li><a>Delivery & Payment</a></li><li><a>Return Policy</a></li><li><a>Contact</a></li></ul></div>
-      <div class="footer-col"><h4>Legal</h4><ul><li><a>Terms of Service</a></li><li><a>Privacy Policy</a></li><li><a>Returns</a></li></ul><h4 style="margin-top:20px">Follow Us</h4><ul><li><a>Facebook</a></li><li><a>Instagram</a></li><li><a>Telegram</a></li></ul></div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="platinum-oil-website.html">All Products</a></li>
+          <li><a>Engine Oils</a></li>
+          <li><a>Transmission Oils</a></li>
+          <li><a>Truck & Heavy Duty</a></li>
+          <li><a>Industrial Lubricants</a></li>
+          <li><a>Brands</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a>Delivery & Shipping</a></li>
+          <li><a>Returns & Refunds</a></li>
+          <li><a>FAQ</a></li>
+          <li><a>Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>For Your Car</h4>
+        <ul>
+          <li><a href="find-my-oil.html">Oil Guide</a></li>
+          <li><a href="find-my-oil.html">Car Care Tips</a></li>
+          <li><a href="find-my-oil.html">Compatibility Checker</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a>📞 +374 11 400 400</a></li>
+          <li><a>💬 WhatsApp</a></li>
+          <li><a>✉️ info@castrol.am</a></li>
+          <li><a>📍 Yerevan, Armenia</a></li>
+        </ul>
+      </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-bottom-txt">© 2025 Platinum Oil. All rights reserved. Yerevan, Armenia.</p>
-      <div class="footer-legal"><a>Terms</a><a>Privacy</a><a>Returns</a></div>
+      <div class="footer-bottom-text">© 2025 Platinum Oil Armenia LLC. Official Lubricant Supplier in Armenia.</div>
+      <div class="footer-social">
+        <div class="social-btn">f</div>
+        <div class="social-btn">📷</div>
+        <div class="social-btn">▶</div>
+        <div class="social-btn">✈️</div>
+      </div>
+      <div class="footer-bottom-links">
+        <a>Privacy Policy</a>
+        <a>Terms</a>
+        <a>Returns</a>
+      </div>
     </div>
   </div>
 </footer>
-</div><!-- /page-home -->
-
-<!-- ════════════════ SHOP PAGE ════════════════ -->
-<div id="page-shop" class="page">
-  <div class="shop-page-hero">
-    <div class="container">
-      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap">
-        <div>
-          <div class="sec-label">Product Catalog</div>
-          <h1 class="sec-title" style="margin-bottom:8px">Shop All Lubricants</h1>
-          <p style="font-size:14.5px;color:var(--muted);font-weight:300">Castrol, Lotos Oil and Royal Super — genuine products, fast delivery across Armenia.</p>
-        </div>
-        <div class="search-bar">
-          <input class="search-input" type="text" placeholder="Search products, viscosity, brand...">
-          <button class="search-btn">🔍</button>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="container" style="padding-top:40px;padding-bottom:80px">
-    <div class="shop-layout">
-      <!-- SIDEBAR -->
-      <aside class="shop-sidebar">
-        <div class="filter-group">
-          <div class="filter-title">Brand</div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">Castrol</span><span class="filter-count">48</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">Lotos Oil</span><span class="filter-count">32</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">Royal Super Oil</span><span class="filter-count">24</span></div>
-        </div>
-        <div class="filter-group">
-          <div class="filter-title">Category</div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">Engine Oils</span><span class="filter-count">62</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Transmission Oils</span><span class="filter-count">14</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Gear Oils</span><span class="filter-count">11</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Truck Oils</span><span class="filter-count">18</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Coolants</span><span class="filter-count">8</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Brake Fluids</span><span class="filter-count">5</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Industrial Oils</span><span class="filter-count">22</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Greases & Care</span><span class="filter-count">9</span></div>
-        </div>
-        <div class="filter-group">
-          <div class="filter-title">Viscosity</div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">0W-20</span><span class="filter-count">6</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">5W-30</span><span class="filter-count">18</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">5W-40</span><span class="filter-count">22</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">10W-40</span><span class="filter-count">16</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">15W-40</span><span class="filter-count">9</span></div>
-        </div>
-        <div class="filter-group">
-          <div class="filter-title">Oil Type</div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">Fully Synthetic</span><span class="filter-count">44</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">Semi-Synthetic</span><span class="filter-count">28</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">Mineral</span><span class="filter-count">12</span></div>
-        </div>
-        <div class="filter-group">
-          <div class="filter-title">Volume</div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">1L</span><span class="filter-count">12</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb checked">✓</div><span class="filter-label">4L / 5L</span><span class="filter-count">54</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">20L</span><span class="filter-count">18</span></div>
-          <div class="filter-option" onclick="toggleFilter(this)"><div class="filter-cb"></div><span class="filter-label">60L / 208L</span><span class="filter-count">8</span></div>
-        </div>
-        <div style="margin-top:20px;padding-top:20px;border-top:1px solid var(--border2)">
-          <button class="btn-gold-out" style="width:100%;justify-content:center;font-size:12px;padding:9px">Reset Filters</button>
-        </div>
-      </aside>
-      <!-- PRODUCT GRID -->
-      <div class="shop-main">
-        <div class="shop-toolbar">
-          <p class="shop-count">Showing <strong>12</strong> of <strong>104</strong> products</p>
-          <select class="sort-select">
-            <option>Sort: Featured</option>
-            <option>Price: Low to High</option>
-            <option>Price: High to Low</option>
-            <option>Newest First</option>
-          </select>
-        </div>
-        <div class="shop-prod-grid" id="shopProdGrid"></div>
-        <div class="pagination">
-          <button class="pg-btn active">1</button>
-          <button class="pg-btn">2</button>
-          <button class="pg-btn">3</button>
-          <button class="pg-btn">4</button>
-          <button class="pg-btn">›</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</div><!-- /page-shop -->
-
-<!-- ════════════════ PRODUCT DETAIL PAGE ════════════════ -->
-<div id="page-product" class="page">
-  <div class="pdp-breadcrumb">
-    <div class="container">
-      <div class="breadcrumb">
-        <a onclick="showPage('home')">Home</a>
-        <span>›</span>
-        <a onclick="showPage('shop')">Shop</a>
-        <span>›</span>
-        <a onclick="showPage('shop')">Engine Oils</a>
-        <span>›</span>
-        <span id="pdp-breadcrumb-name">Castrol EDGE 5W-30 LL</span>
-      </div>
-    </div>
-  </div>
-  <div class="container">
-    <div class="pdp-layout">
-      <!-- LEFT -->
-      <div class="pdp-left">
-        <div class="pdp-main-img" id="pdpMainImg">🛢️</div>
-        <div class="pdp-thumbs">
-          <div class="pdp-thumb active">🛢️</div>
-          <div class="pdp-thumb">📦</div>
-          <div class="pdp-thumb">📋</div>
-          <div class="pdp-thumb">🏷️</div>
-        </div>
-      </div>
-      <!-- RIGHT -->
-      <div class="pdp-right">
-        <div class="pdp-brand-link" id="pdpBrand">CASTROL</div>
-        <div class="pdp-name" id="pdpName">EDGE 5W-30 LL</div>
-        <p class="pdp-short">Advanced full SAPS fully synthetic engine oil that keeps pistons up to 40% cleaner for maximum engine performance. Suitable for BMW, Mercedes-Benz and Volkswagen Group vehicles.</p>
-        <div class="pdp-attrs">
-          <div class="pdp-attr"><div class="pdp-attr-label">Viscosity</div><div class="pdp-attr-val" id="pdpVisc">5W-30</div></div>
-          <div class="pdp-attr"><div class="pdp-attr-label">Type</div><div class="pdp-attr-val">Full Syn.</div></div>
-          <div class="pdp-attr"><div class="pdp-attr-label">Volume</div><div class="pdp-attr-val" id="pdpVol">4L</div></div>
-        </div>
-        <div class="pdp-stock">Available — In Stock</div>
-        <div class="vol-selector">
-          <div class="vol-label">Select Volume</div>
-          <div class="vol-options">
-            <div class="vol-opt active" onclick="selectVol(this,'4L','18,500')">4L</div>
-            <div class="vol-opt" onclick="selectVol(this,'5L','22,000')">5L</div>
-            <div class="vol-opt" onclick="selectVol(this,'20L','82,000')">20L</div>
-          </div>
-        </div>
-        <div class="pdp-price-row">
-          <div>
-            <div class="pdp-price-label">Retail Price</div>
-            <div class="pdp-price" id="pdpPrice">18,500 <span style="font-size:18px;color:var(--muted)">AMD</span></div>
-          </div>
-        </div>
-        <div class="qty-row">
-          <span class="qty-label">Quantity</span>
-          <div class="qty-ctrl">
-            <button class="qty-btn" onclick="changeQty(-1)">−</button>
-            <input class="qty-val" id="qtyVal" value="1" type="number" min="1">
-            <button class="qty-btn" onclick="changeQty(1)">+</button>
-          </div>
-        </div>
-        <div class="pdp-cta">
-          <button class="btn-primary" onclick="addToCart()">🛒 Add to Cart</button>
-          <button class="btn-sec">⚡ Buy Now</button>
-          <button class="btn-gold-out">💬 Ask Expert</button>
-        </div>
-        <div class="pdp-trust">
-          <div class="pdp-trust-badge"><span class="pdp-trust-badge-icon">✓</span>Genuine Product</div>
-          <div class="pdp-trust-badge"><span class="pdp-trust-badge-icon">📄</span>TDS Available</div>
-          <div class="pdp-trust-badge"><span class="pdp-trust-badge-icon">👨‍🔧</span>Expert Support</div>
-          <div class="pdp-trust-badge"><span class="pdp-trust-badge-icon">🚚</span>Fast Delivery</div>
-        </div>
-        <!-- TABS -->
-        <div class="pdp-tabs">
-          <div class="pdp-tab-nav">
-            <button class="pdp-tab active" onclick="switchPdpTab(this,'tab-overview')">Overview</button>
-            <button class="pdp-tab" onclick="switchPdpTab(this,'tab-specs')">Specifications</button>
-            <button class="pdp-tab" onclick="switchPdpTab(this,'tab-approvals')">Approvals</button>
-            <button class="pdp-tab" onclick="switchPdpTab(this,'tab-docs')">Documents</button>
-            <button class="pdp-tab" onclick="switchPdpTab(this,'tab-compat')">Compatibility</button>
-          </div>
-          <div id="tab-overview" class="pdp-tab-content active">
-            <p style="font-size:14px;color:var(--muted);line-height:1.72;margin-bottom:14px">Castrol EDGE 5W-30 LL is a premium fully synthetic engine oil formulated with Fluid Titanium Technology that physically changes its behavior under pressure to reduce metal-to-metal contact and deliver maximum engine performance.</p>
-            <p style="font-size:14px;color:var(--muted);line-height:1.72;margin-bottom:14px">Designed for drivers who demand maximum performance from their vehicle. It is suitable for use in highly turbocharged and high performance naturally aspirated petrol and diesel engines in cars and vans requiring a ACEA C3 specification oil.</p>
-            <p style="font-size:14px;color:var(--muted);line-height:1.72"><strong style="color:var(--white)">Suitable for:</strong> BMW, Mercedes-Benz, Volkswagen Group vehicles (VW, Audi, Skoda, SEAT) and others requiring ACEA C3 specification.</p>
-          </div>
-          <div id="tab-specs" class="pdp-tab-content">
-            <table class="spec-table">
-              <tr><td>Brand</td><td>Castrol</td></tr>
-              <tr><td>Product Line</td><td>EDGE</td></tr>
-              <tr><td>Viscosity Grade</td><td>5W-30</td></tr>
-              <tr><td>Volume</td><td>4L / 5L / 20L available</td></tr>
-              <tr><td>Oil Type</td><td>Fully Synthetic</td></tr>
-              <tr><td>Vehicle Type</td><td>Passenger Cars, SUVs</td></tr>
-              <tr><td>Fuel Type</td><td>Petrol & Diesel</td></tr>
-              <tr><td>Category</td><td>Engine Oil</td></tr>
-              <tr><td>Application</td><td>Modern turbocharged engines</td></tr>
-            </table>
-          </div>
-          <div id="tab-approvals" class="pdp-tab-content">
-            <p style="font-size:13px;color:var(--muted);margin-bottom:16px">This product meets or exceeds the following industry standards and OEM approvals:</p>
-            <div class="approval-grid">
-              <span class="approval-badge">ACEA C3</span>
-              <span class="approval-badge">API SN/CF</span>
-              <span class="approval-badge">BMW Longlife-04</span>
-              <span class="approval-badge">MB 229.31</span>
-              <span class="approval-badge">MB 229.51</span>
-              <span class="approval-badge">VW 502 00</span>
-              <span class="approval-badge">VW 505 00</span>
-              <span class="approval-badge">VW 505 01</span>
-            </div>
-          </div>
-          <div id="tab-docs" class="pdp-tab-content">
-            <div class="doc-links">
-              <a class="doc-link"><div class="doc-link-icon">📄</div><div><div class="doc-link-name">Technical Data Sheet (TDS)</div><div class="doc-link-desc">Full technical specifications, performance data and application guidelines</div></div></a>
-              <a class="doc-link"><div class="doc-link-icon">🛡️</div><div><div class="doc-link-name">Safety Data Sheet (SDS)</div><div class="doc-link-desc">Safety, handling and environmental information</div></div></a>
-            </div>
-          </div>
-          <div id="tab-compat" class="pdp-tab-content">
-            <div class="compat-box">
-              <p>Not sure if this oil fits your car? Send us your car details and our specialist will verify compatibility before you order.</p>
-              <button class="btn-primary">💬 Check Compatibility</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- RELATED -->
-    <div style="padding-bottom:72px">
-      <div class="sec-label" style="margin-bottom:14px">Related Products</div>
-      <div class="sec-title" style="margin-bottom:32px;font-size:32px">You Might Also Need</div>
-      <div class="related-grid" id="relatedGrid"></div>
-    </div>
-  </div>
-</div><!-- /page-product -->
-
-<!-- MOBILE BAR -->
-<div class="mobile-bar">
-  <div class="mobile-bar-inner">
-    <button class="mb-btn active" onclick="showPage('home')"><span class="mb-icon">🏠</span>Home</button>
-    <button class="mb-btn" onclick="showPage('shop')"><span class="mb-icon">🛒</span>Shop</button>
-    <button class="mb-btn"><span class="mb-icon">🔍</span>Find Oil</button>
-    <button class="mb-btn"><span class="mb-icon">💬</span>WhatsApp</button>
-    <button class="mb-btn"><span class="mb-icon">🛒</span>Cart</button>
-  </div>
-</div>
 
 <script>
-// ── PRODUCT DATA ──
 const products = [
-  {id:1,brand:'Castrol',name:'EDGE 5W-30 LL',visc:'5W-30',vol:'4L',type:'Fully Synthetic',spec:'ACEA C3 · BMW LL-04 · MB 229.51',price:'18,500',badge:'badge-s',emoji:'🛢️'},
-  {id:2,brand:'Castrol',name:'MAGNATEC 5W-40',visc:'5W-40',vol:'4L',type:'Fully Synthetic',spec:'ACEA A3/B4 · API SN · VW 502.00',price:'16,900',badge:'badge-s',emoji:'🛢️'},
-  {id:3,brand:'Castrol',name:'GTX 10W-40',visc:'10W-40',vol:'4L',type:'Semi-Synthetic',spec:'ACEA A3/B4 · API SN/CF',price:'12,500',badge:'badge-ss',emoji:'🛢️'},
-  {id:4,brand:'Lotos Oil',name:'Synthetic Plus 5W-40',visc:'5W-40',vol:'4L',type:'Fully Synthetic',spec:'ACEA A3/B4 · API SN · MB 229.3',price:'14,200',badge:'badge-s',emoji:'🛢️'},
-  {id:5,brand:'Lotos Oil',name:'Semisynthetic 10W-40',visc:'10W-40',vol:'4L',type:'Semi-Synthetic',spec:'ACEA A3/B3 · API SL/CF',price:'11,800',badge:'badge-ss',emoji:'🛢️'},
-  {id:6,brand:'Royal Super',name:'Royal Super 5W-30',visc:'5W-30',vol:'4L',type:'Fully Synthetic',spec:'ACEA C3 · API SN',price:'10,500',badge:'badge-s',emoji:'🛢️'},
-  {id:7,brand:'Royal Super',name:'Royal Super 10W-40',visc:'10W-40',vol:'4L',type:'Semi-Synthetic',spec:'ACEA A3/B4 · API SN/CF',price:'9,200',badge:'badge-ss',emoji:'🛢️'},
-  {id:8,brand:'Castrol',name:'VECTON 15W-40',visc:'15W-40',vol:'20L',type:'Mineral',spec:'ACEA E7 · API CI-4 · Volvo VDS-3',price:'38,000',badge:'badge-m',emoji:'🛢️'},
-  {id:9,brand:'Castrol',name:'EDGE 0W-20',visc:'0W-20',vol:'4L',type:'Fully Synthetic',spec:'ACEA C5 · API SP · Honda HTO-06',price:'22,000',badge:'badge-s',emoji:'🛢️'},
-  {id:10,brand:'Lotos Oil',name:'Diesel Fleet 15W-40',visc:'15W-40',vol:'20L',type:'Mineral',spec:'ACEA E7 · API CI-4/SL',price:'32,000',badge:'badge-m',emoji:'🛢️'},
-  {id:11,brand:'Royal Super',name:'Royal Super 5W-40',visc:'5W-40',vol:'4L',type:'Fully Synthetic',spec:'ACEA A3/B4 · API SN',price:'11,200',badge:'badge-s',emoji:'🛢️'},
-  {id:12,brand:'Castrol',name:'MAGNATEC STOP-START 5W-30',visc:'5W-30',vol:'4L',type:'Fully Synthetic',spec:'ACEA C2 · API SN · PSA B71 2290',price:'17,500',badge:'badge-s',emoji:'🛢️'},
+  {name:'Castrol EDGE 5W-30 LL',visc:'5W-30',vol:'4L',fuel:'Petrol / Diesel',price:'AMD 18,500',badge:'bestseller',emoji:'🛢️'},
+  {name:'Castrol MAGNATEC 5W-40 A3/B4',visc:'5W-40',vol:'4L',fuel:'Petrol / Diesel',price:'AMD 16,900',badge:'bestseller',emoji:'🛢️'},
+  {name:'Castrol EDGE 0W-20 LL',visc:'0W-20',vol:'4L',fuel:'Petrol / Diesel / Hybrid',price:'AMD 22,000',badge:'instock',emoji:'🛢️'},
+  {name:'Lotos Synthetic Plus 5W-40',visc:'5W-40',vol:'4L',fuel:'Petrol / Diesel',price:'AMD 14,200',badge:'',emoji:'🛢️'},
+  {name:'Royal Super 10W-40',visc:'10W-40',vol:'4L',fuel:'Petrol / Diesel',price:'AMD 9,200',badge:'',emoji:'🛢️'},
 ];
 
-function makeCard(p, forShop=false) {
-  return `<div class="prod-card" onclick="showProduct(${p.id})">
-    <div class="prod-img">
-      ${p.emoji}
-      <span class="prod-badge ${p.badge}">${p.type}</span>
-      <span class="stock-dot"></span>
-    </div>
+document.getElementById('prodGrid').innerHTML = products.map(p=>`
+  <div class="prod-card">
+    ${p.badge==='bestseller'?'<div class="prod-badge-wrap"><span class="prod-badge badge-bestseller">Bestseller</span></div>':''}
+    ${p.badge==='instock'?'<div class="prod-badge-wrap"><span class="prod-badge badge-instock">In Stock</span></div>':''}
+    <div class="prod-wishlist">♡</div>
+    <div class="prod-img"><div class="prod-img-inner">${p.emoji}</div></div>
     <div class="prod-body">
-      <div class="prod-brand">${p.brand}</div>
       <div class="prod-name">${p.name}</div>
-      <div class="prod-meta">
+      <div class="prod-tags">
         <span class="prod-tag">${p.visc}</span>
         <span class="prod-tag">${p.vol}</span>
       </div>
-      <div class="prod-spec">${p.spec}</div>
-      <div class="prod-footer">
-        <div class="prod-price">${p.price} <small>AMD</small></div>
-        <button class="add-cart-btn" onclick="event.stopPropagation();addToCartById(${p.id})">+ Cart</button>
-      </div>
-      <button class="ask-fit-btn">Ask if fits my car</button>
+      <div class="prod-fuel">${p.fuel}</div>
+      <div class="prod-price">${p.price} <span>/ ${p.vol}</span></div>
+      <button class="btn-add-cart">🛒 Add to Cart</button>
+      <a class="prod-details-link">View details →</a>
     </div>
-  </div>`;
-}
+  </div>
+`).join('');
 
-// Render home grid (8 products)
-document.getElementById('homeProdGrid').innerHTML = products.slice(0,8).map(p=>makeCard(p)).join('');
-// Render shop grid (12 products)
-document.getElementById('shopProdGrid').innerHTML = products.map(p=>makeCard(p,true)).join('');
-// Render related (3 products)
-document.getElementById('relatedGrid').innerHTML = products.slice(1,4).map(p=>makeCard(p)).join('');
-
-// ── NAVIGATION ──
-let cartItems = 0;
-function showPage(name) {
-  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-  document.getElementById('page-'+name).classList.add('active');
-  window.scrollTo({top:0,behavior:'smooth'});
-  // update mobile bar
-  document.querySelectorAll('.mb-btn').forEach(b=>b.classList.remove('active'));
-  const map={home:0,shop:1};
-  if(map[name]!==undefined) document.querySelectorAll('.mb-btn')[map[name]].classList.add('active');
-}
-
-function showProduct(id) {
-  const p = products.find(x=>x.id===id);
-  if(p){
-    document.getElementById('pdp-breadcrumb-name').textContent = p.brand+' '+p.name;
-    document.getElementById('pdpBrand').textContent = p.brand.toUpperCase();
-    document.getElementById('pdpName').textContent = p.name;
-    document.getElementById('pdpVisc').textContent = p.visc;
-    document.getElementById('pdpVol').textContent = p.vol;
-    document.getElementById('pdpPrice').innerHTML = p.price+' <span style="font-size:18px;color:var(--muted)">AMD</span>';
-    document.getElementById('qtyVal').value = 1;
-    // reset tabs
-    document.querySelectorAll('.pdp-tab').forEach(t=>t.classList.remove('active'));
-    document.querySelectorAll('.pdp-tab-content').forEach(t=>t.classList.remove('active'));
-    document.querySelector('.pdp-tab').classList.add('active');
-    document.getElementById('tab-overview').classList.add('active');
-  }
-  showPage('product');
-}
-
-// ── TABS ──
-function switchTab(el) {
-  el.closest('.tabs').querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
-  el.classList.add('active');
-}
-function switchPdpTab(el, contentId) {
-  el.closest('.pdp-tab-nav').querySelectorAll('.pdp-tab').forEach(t=>t.classList.remove('active'));
-  document.querySelectorAll('.pdp-tab-content').forEach(t=>t.classList.remove('active'));
-  el.classList.add('active');
-  document.getElementById(contentId).classList.add('active');
-}
-
-// ── FILTERS ──
-function toggleFilter(el) {
-  const cb = el.querySelector('.filter-cb');
-  cb.classList.toggle('checked');
-  cb.textContent = cb.classList.contains('checked') ? '✓' : '';
-}
-
-// ── CART ──
-function addToCart() {
-  cartItems++;
-  document.getElementById('cartCount').textContent = cartItems;
-  const btn = document.querySelector('.pdp-cta .btn-primary');
-  const orig = btn.innerHTML;
-  btn.innerHTML = '✓ Added!';
-  btn.style.background = 'var(--green)';
-  setTimeout(()=>{btn.innerHTML=orig;btn.style.background='';},1400);
-}
-function addToCartById(id) {
-  cartItems++;
-  document.getElementById('cartCount').textContent = cartItems;
-}
-
-// ── VOL / QTY ──
-function selectVol(el, vol, price) {
-  document.querySelectorAll('.vol-opt').forEach(v=>v.classList.remove('active'));
-  el.classList.add('active');
-  document.getElementById('pdpVol').textContent = vol;
-  document.getElementById('pdpPrice').innerHTML = price+' <span style="font-size:18px;color:var(--muted)">AMD</span>';
-}
-function changeQty(delta) {
-  const input = document.getElementById('qtyVal');
-  const val = Math.max(1, parseInt(input.value||1)+delta);
-  input.value = val;
-}
-
-// ── SCROLL REVEAL ──
+// Scroll reveal
 const observer = new IntersectionObserver(entries=>{
   entries.forEach(e=>{
-    if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}
+    if(e.isIntersecting){
+      e.target.style.opacity='1';
+      e.target.style.transform='translateY(0)';
+    }
   });
 },{threshold:0.08});
-document.querySelectorAll('.g-card,.cat-card,.prod-card,.brand-card,.b2b-card,.art-card').forEach(el=>{
+document.querySelectorAll('.prod-card,.cat-card,.why-card,.article-card,.review-card,.dist-check').forEach(el=>{
   el.style.opacity='0';
-  el.style.transform='translateY(18px)';
-  el.style.transition='opacity .55s ease, transform .55s ease, border-color .3s, box-shadow .3s, transform .3s';
+  el.style.transform='translateY(16px)';
+  el.style.transition='opacity .5s ease, transform .5s ease, border-color .25s, box-shadow .25s, transform .25s';
   observer.observe(el);
 });
 </script>
